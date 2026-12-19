@@ -1,3983 +1,1568 @@
 [
   {
-    "id": 1,
-    "chapter": "第一章",
-    "source": "圖片",
-    "image": "assets/q001.webp",
-    "answer": "A",
-    "text": "下列何者是資產管理業務的特性？",
+    "id": 801,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第1頁",
+    "sourceIndex": 1,
+    "text": "何種證券報酬間之相關性會導致最有效的風險分散?",
     "options": [
-      "經驗密集",
-      "專業鬆散",
-      "人數眾多",
-      "市場不明"
+      "高度正相關",
+      "互為負相關",
+      "互為正相關",
+      "各證券間報酬無關"
     ],
-    "review_status": "已對照原圖校對",
-    "verified_from_image": true,
-    "original_index": 1,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 2,
-    "chapter": "第一章",
-    "source": "圖片",
-    "image": "assets/q002.webp",
     "answer": "B",
-    "text": "下列何者不是資產管理業務對投資人的好處？",
-    "options": [
-      "可作為跨國投資管道",
-      "可有效集中風險",
-      "可作為租稅規劃工具",
-      "可彌補投資人專業能力的不足"
-    ],
-    "review_status": "已對照原圖校對",
-    "verified_from_image": true,
-    "original_index": 2,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "section": "8.1 投資組合的報酬與風險",
+    "page": 1,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 3,
-    "chapter": "第一章",
-    "source": "圖片",
-    "image": "assets/q003.webp",
-    "answer": "C",
-    "text": "下列何者不是投信公司的業務？",
+    "id": 802,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第1頁",
+    "sourceIndex": 2,
+    "text": "若由 10 種股票構成投資組合,每種股票在投資組合中的權重皆為 0.1,若每種股票的預期報酬率者皆為 20%,則此投資組合的預期報酬率為?",
     "options": [
-      "發行共同基金",
-      "代客操作",
-      "貸款給一般大眾",
-      "發行私募基金"
-    ],
-    "review_status": "已對照原圖校對",
-    "verified_from_image": true,
-    "original_index": 3,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 4,
-    "chapter": "第一章",
-    "source": "圖片",
-    "image": "assets/q004.webp",
-    "answer": "D",
-    "text": "下列何者為信託業可以經營的業務項目？",
-    "options": [
-      "金錢信託",
-      "有價證券信託",
-      "著作權信託",
-      "以上皆是"
-    ],
-    "review_status": "已對照原圖校對",
-    "verified_from_image": true,
-    "original_index": 4,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "金錢、有價證券與著作權均可作為信託財產，D符合題意。"
-  },
-  {
-    "id": 5,
-    "chapter": "第一章",
-    "source": "圖片",
-    "image": "assets/q005.webp",
-    "answer": "B",
-    "text": "下列何者不是中華郵政公司的業務？",
-    "options": [
-      "郵務",
-      "發行基金",
-      "儲匯",
-      "壽險"
-    ],
-    "review_status": "已對照原圖校對",
-    "verified_from_image": true,
-    "original_index": 5,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 6,
-    "chapter": "第一章",
-    "source": "圖片",
-    "image": "assets/q006.webp",
-    "answer": "C",
-    "text": "下列何者不是退休基金操作必須兼顧的特性？",
-    "options": [
-      "安全性",
-      "收益性",
-      "固定性",
-      "福利性"
-    ],
-    "review_status": "已對照原圖校對",
-    "verified_from_image": true,
-    "original_index": 6,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 7,
-    "chapter": "第一章",
-    "source": "圖片",
-    "image": "assets/q007.webp",
-    "answer": "A",
-    "text": "下列何者不是投資共同基金的優點？",
-    "options": [
-      "投資觸角限國內",
-      "多角化投資",
-      "風險分散",
-      "當作租稅規劃的工具"
-    ],
-    "review_status": "已對照原圖校對",
-    "verified_from_image": true,
-    "original_index": 7,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 8,
-    "chapter": "第二章",
-    "source": "圖片",
-    "image": "assets/q008.webp",
-    "answer": "B",
-    "text": "下列何者是依投資區域區分的共同基金類型？",
-    "options": [
-      "封閉型基金",
-      "區域型基金",
-      "收益型基金",
-      "貨幣市場基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 8,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 9,
-    "chapter": "第二章",
-    "source": "圖片",
-    "image": "assets/q009.webp",
-    "answer": "D",
-    "text": "下列何者是依投資目標區分的共同基金類型？",
-    "options": [
-      "開放型基金",
-      "債券型基金",
-      "區域型基金",
-      "成長型基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 9,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 10,
-    "chapter": "第二章",
-    "source": "圖片",
-    "image": "assets/q010.webp",
-    "answer": "C",
-    "text": "下列何者是依發行後的交易方式區分的共同基金類型？",
-    "options": [
-      "平衡型基金",
-      "全球型基金",
-      "開放型基金",
-      "收益型基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 10,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 11,
-    "chapter": "第二章",
-    "source": "圖片",
-    "image": "assets/q011.webp",
-    "answer": "A",
-    "text": "「在發行之後，投資人並無法直接向投信公司申購或贖回，而必須在證券集中市場下單買賣共同基金的受益憑證。」是哪種類型的基金？",
-    "options": [
-      "封閉型基金",
-      "開放型基金",
-      "全球型基金",
-      "債券型基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 11,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 12,
-    "chapter": "第二章",
-    "source": "圖片",
-    "image": "assets/q012.webp",
-    "answer": "B",
-    "text": "「投資區域僅局限於某單一國家的金融市場」是哪種類型的基金？",
-    "options": [
-      "開放型基金",
-      "單一市場型基金",
-      "區域型基金",
-      "成長型基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 12,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 13,
-    "chapter": "第二章",
-    "source": "圖片",
-    "image": "assets/q013.webp",
-    "answer": "A",
-    "text": "「以低股價淨值比、低本益比或高股息的股票為投資標的」是哪種股票型基金？",
-    "options": [
-      "價值型基金",
-      "中小型基金",
-      "中概股基金",
-      "科技類股基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 13,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 14,
-    "chapter": "第二章",
-    "source": "圖片",
-    "image": "assets/q014.webp",
-    "answer": "D",
-    "text": "下列何者不是衍生性金融商品基金投資的標的？",
-    "options": [
-      "期貨",
-      "選擇權",
-      "權證",
-      "股票"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 14,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 15,
-    "chapter": "第三章",
-    "source": "圖片",
-    "image": "assets/q015.webp",
-    "answer": "C",
-    "text": "下列何者不是共同基金操作收益來源？",
-    "options": [
-      "利息收入",
-      "證券價差收益",
-      "匯兌損益",
-      "股利收入"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項",
-    "verified_from_image": true,
-    "original_index": 15,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 16,
-    "chapter": "第三章",
-    "source": "圖片",
-    "image": "assets/q016.webp",
-    "answer": "B",
-    "text": "下列何者不是基金投資人的收益來源？",
-    "options": [
-      "基金淨值價差收益",
-      "管理費",
-      "匯兌損益",
-      "基金配息收入"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 16,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 17,
-    "chapter": "第三章",
-    "source": "圖片",
-    "image": "assets/q017.webp",
-    "answer": "A",
-    "text": "基金淨值每日會隨著市場行情的變化及基金經理人的操作而產生變化，當基金淨值上漲超過投資人的申購成本時，即產生下列何者？",
-    "options": [
-      "基金淨值價差收益",
-      "股利收入",
-      "利息收入",
-      "匯兌損益"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 17,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 18,
-    "chapter": "第三章",
-    "source": "圖片",
-    "image": "assets/q018.webp",
-    "answer": "D",
-    "text": "配息基金若按配息的頻率，可分成四大類，下列何者不是？",
-    "options": [
-      "季配息",
-      "半年配息",
-      "年配息",
-      "兩年配息"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 18,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 19,
-    "chapter": "第三章",
-    "source": "圖片",
-    "image": "assets/q019.webp",
-    "answer": "B",
-    "text": "下列何者不是投資共同基金的風險？",
-    "options": [
-      "市場風險",
-      "物流風險",
-      "利率風險",
-      "匯率風險"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 19,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 20,
-    "chapter": "第三章",
-    "source": "圖片",
-    "image": "assets/q020.webp",
-    "answer": "C",
-    "text": "物價上漲會侵蝕投資人的報酬率，使其購買能力降低，這是哪一種共同基金投資風險？",
-    "options": [
-      "信用風險",
-      "市場風險",
-      "通貨膨脹風險",
-      "利率風險"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 20,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "物價上漲降低實質購買力，屬通貨膨脹風險，C。"
-  },
-  {
-    "id": 21,
-    "chapter": "第三章",
-    "source": "圖片",
-    "image": "assets/q021.webp",
-    "answer": "A",
-    "text": "投資人所持金融資產不易變現的風險，這是哪一種共同基金投資風險？",
-    "options": [
-      "流動性風險",
-      "匯率風險",
-      "通貨膨脹風險",
-      "市場風險"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 21,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 22,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q022.webp",
-    "answer": "C",
-    "text": "下列哪一種基金募集案件適用申報生效制？",
-    "options": [
-      "在國外募集、投資國內的股票型基金",
-      "以結構式利率商品或可轉債為主要投資標的的基金",
-      "在國內募集、投資國外的保本型基金",
-      "新設立投信公司所募集的首檔基金"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項",
-    "verified_from_image": true,
-    "original_index": 22,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 23,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q023.webp",
-    "answer": "B",
-    "text": "一般股票型基金投資於任一上市（櫃）公司股票及公司債或金融債券之總金額，不得超過本基金淨資產價值之多少？",
-    "options": [
-      "5%",
+      "2%",
       "10%",
       "20%",
-      "30%"
+      "200%"
     ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 23,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 24,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q024.webp",
     "answer": "C",
-    "text": "私募基金的募集對象包括符合條件的自然人、法人或基金，其中自然人必須提供多少金額以上的財力證明？",
-    "options": [
-      "1,000萬元",
-      "2,000萬元",
-      "3,000萬元",
-      "5,000萬元"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 24,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "section": "8.1 投資組合的報酬與風險",
+    "page": 1,
+    "note": "加權平均：10 × 0.1 × 20% = 20%。",
+    "image": ""
   },
   {
-    "id": 25,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q025.webp",
-    "answer": "D",
-    "text": "為了讓私募基金投資人有更多選擇，金管會於2021年開放多幣別私募基金，惟其投資外國有價證券金額應達多少百分比以上？",
+    "id": 803,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第2頁",
+    "sourceIndex": 3,
+    "text": "若甲股票的報酬率標準差為 0.2,甲和乙股票的報酬率共變數是 0.005,甲和乙股票的報酬率相關係數為0.5,則乙股票的報酬率標準差為?",
     "options": [
-      "40%",
-      "50%",
-      "60%",
-      "70%"
+      "0.05",
+      "0.1",
+      "0.15",
+      "0.2"
     ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 25,
-    "answer_review": "官方法規核實",
-    "answer_review_note": "2021年金管會多幣別私募基金規定：投資外國有價證券至少70%，答案D。",
-    "answer_review_source": "https://law.fsc.gov.tw/LawContent.aspx?id=GL003126"
-  },
-  {
-    "id": 26,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q026.webp",
-    "answer": "D",
-    "text": "下列何者並非開放型基金的銷售管道？",
-    "options": [
-      "投信公司",
-      "證券商",
-      "銀行",
-      "保險公司"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 26,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 27,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q027.webp",
-    "answer": "C",
-    "text": "下列哪一種基金申購方式是以「逢高減碼、逢低加碼」為投資原則？",
-    "options": [
-      "單筆投資",
-      "定期定額投資",
-      "定期不定額投資",
-      "定額不定期投資"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 27,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 28,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q028.webp",
-    "answer": "B",
-    "text": "有關基金申購及贖回流程的敘述，何者錯誤？",
-    "options": [
-      "基金單筆申購時，申購當天就必須支付申購價款及手續費",
-      "基金贖回價格是以贖回申請日當天的基金淨值計算",
-      "若是贖回投資國內的境內股票型基金，付款日通常為贖回申請日之次3個營業日",
-      "基金申購價格是以申購申請日當天的基金淨值計算"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 28,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 29,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q029.webp",
-    "answer": "C",
-    "text": "根據投信公司的定義，若投資人申購基金後幾日內贖回，會被視為短線交易？",
-    "options": [
-      "3",
-      "5",
-      "7",
-      "14"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 29,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 30,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q030.webp",
     "answer": "A",
-    "text": "下列何者不屬於基金內扣的費用項目？",
-    "options": [
-      "申購手續費",
-      "保管費",
-      "管理費",
-      "分銷費"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 30,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "section": "8.1 投資組合的報酬與風險",
+    "page": 2,
+    "note": "Cov(A,B)=ρ×σA×σB；σB=0.005÷(0.5×0.2)=0.05。",
+    "image": ""
   },
   {
-    "id": 31,
-    "chapter": "第四章",
-    "source": "圖片",
-    "image": "assets/q031.webp",
-    "answer": "C",
-    "text": "有關櫃檯買賣中心之開放型基金交易平台的敘述，何者錯誤？",
+    "id": 804,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第2頁",
+    "sourceIndex": 4,
+    "text": "大雄投資 400 元買甲股票,甲股票期望報酬率為 10%;投資 200 元買乙股票,乙股票的期望報酬率為15%;投資 400 元買丙股票,丙股票的期望報酬率為 17%,則此投資組合的期望報酬率為:",
     "options": [
-      "交易時間為每營業日9:00～15:00",
-      "賣出時必須支付千分之一的證券交易稅",
-      "最低成交單位為1000個受益權單位",
-      "使用現有證券交易帳戶及證券集保存摺即可交易"
+      "13.5%",
+      "15%",
+      "14%",
+      "13.8%"
     ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 31,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 32,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q032.webp",
-    "answer": "C",
-    "text": "以下有關境外基金之敘述，何者為非？",
-    "options": [
-      "境外基金之私募不得為一般廣告或公開勸募",
-      "境外基金是指於中華民國境外設立，具證券投資信託基金性質者",
-      "所有境外基金之銷售或代理募集者，皆需經中央銀行同意",
-      "任何人非經主管機關核准或向主管機關申報生效後，不得在中華民國境內從事或代理募集、銷售、投資顧問境外基金"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 32,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 33,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q033.webp",
-    "answer": "B",
-    "text": "下列敘述何者有誤？",
-    "options": [
-      "境外基金的註冊地點在台灣境外",
-      "境內基金必以新台幣為計價幣別",
-      "在境內募集、投資海外的國際基金屬於境內基金的一種",
-      "境外基金多以外幣為計價幣別"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 33,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 34,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q034.webp",
     "answer": "D",
-    "text": "下列何者得擔任境外基金之銷售機構？甲、證券投資信託事業；乙、證券投資顧問事業；丙、證券經紀商；丁、銀行",
+    "section": "8.1 投資組合的報酬與風險",
+    "page": 2,
+    "note": "總投入 1,000 元；400/1000×10% + 200/1000×15% + 400/1000×17% = 13.8%。",
+    "image": ""
+  },
+  {
+    "id": 805,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第2頁",
+    "sourceIndex": 5,
+    "text": "充分分散風險(Well-diversified)之投資組合,其期望報酬率為:",
     "options": [
-      "僅丙",
+      "0",
+      "無風險利率",
+      "100%",
+      "依貝它(Beta)係數大小而定"
+    ],
+    "answer": "D",
+    "section": "8.2 投資組合的風險分散",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 806,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第3頁",
+    "sourceIndex": 6,
+    "text": "將多種投資標的集合起來,避免風險過度集中於單一投資標的,以達風險分散之目的,是為:",
+    "options": [
+      "投資學",
+      "投資信託",
+      "投資組合",
+      "避險基金"
+    ],
+    "answer": "C",
+    "section": "8.2 投資組合的風險分散",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 807,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第3頁",
+    "sourceIndex": 7,
+    "text": "資本市場線上,在市場投資組合與無風險資產之間的投資組合,其投資於市場投資組合之權重為:",
+    "options": [
+      "大於100%",
+      "等於100%",
+      "在0與100%之間",
+      "小於0"
+    ],
+    "answer": "C",
+    "section": "8.3 效率前緣與投資組合的選擇",
+    "page": 3,
+    "note": "介於無風險資產與市場組合之間，市場組合的配置比率在 0%～100%。",
+    "image": ""
+  },
+  {
+    "id": 808,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第3頁",
+    "sourceIndex": 8,
+    "text": "何者為效率投資組合(Efficient Portfolio)之特性?",
+    "options": [
+      "其貝它(Beta)係數等於1",
+      "其為風險最低,報酬率最高之組合",
+      "其報酬率一定高於市場組合報酬率",
+      "其為已充分分散風險之組合"
+    ],
+    "answer": "D",
+    "section": "8.3 效率前緣與投資組合的選擇",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 809,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第4頁",
+    "sourceIndex": 9,
+    "text": "證券市場線中,何者的變動將使SML斜率變平緩?",
+    "options": [
+      "β的減少",
+      "通貨膨脹率下降",
+      "Rm的減少",
+      "Rf的減少"
+    ],
+    "answer": "C",
+    "section": "8.3 效率前緣與投資組合的選擇",
+    "page": 4,
+    "note": "SML 斜率為 Rm−Rf；其他條件不變，Rm 下降使斜率下降。",
+    "image": ""
+  },
+  {
+    "id": 810,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第4頁",
+    "sourceIndex": 10,
+    "text": "假設市場預期報酬率為17%,無風險報酬率為7%,且A公司之貝它(Beta)係數為0.75。根據以上之資料來衡量A公司之必要報酬率,則A公司之風險溢酬為:",
+    "options": [
+      "12%",
+      "10%",
+      "9%",
+      "7.50%"
+    ],
+    "answer": "D",
+    "section": "8.4 資本資產訂價模式與套利訂價理論",
+    "page": 4,
+    "note": "風險溢酬 = β(Rm−Rf) = 0.75×(17%−7%) = 7.5%；必要報酬率則為 7%+7.5%=14.5%。",
+    "image": ""
+  },
+  {
+    "id": 811,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第4頁",
+    "sourceIndex": 11,
+    "text": "APT不同於CAPM,主要是因APT:",
+    "options": [
+      "更強調市場風險",
+      "不需強調分散風險",
+      "包含多項非系統風險因素",
+      "包含多項系統風險因素"
+    ],
+    "answer": "D",
+    "section": "8.4 資本資產訂價模式與套利訂價理論",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 812,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第5頁",
+    "sourceIndex": 12,
+    "text": "根據 CAPM,「高風險,高報酬」中之風險是指:",
+    "options": [
+      "可分散風險",
+      "不可分散風險",
+      "總風險",
+      "CAPM 中無明確定義"
+    ],
+    "answer": "B",
+    "section": "8.4 資本資產訂價模式與套利訂價理論",
+    "page": 5,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 813,
+    "chapter": "第八章",
+    "source": "第8章自我評量 PDF · 第5頁",
+    "sourceIndex": 13,
+    "text": "依據 CAPM 若市場上之 A 股票的預期報酬率為 13%,且市場預期報酬率為16%,無風險 利率為 6%。則 A 股票的貝它(β)值為多少?",
+    "options": [
+      "0.7",
+      "0.65",
+      "0.55",
+      "0.45"
+    ],
+    "answer": "A",
+    "section": "8.4 資本資產訂價模式與套利訂價理論",
+    "page": 5,
+    "note": "β=(Ri−Rf)/(Rm−Rf)=(13%−6%)/(16%−6%)=0.7。",
+    "image": ""
+  },
+  {
+    "id": 901,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第1頁",
+    "sourceIndex": 1,
+    "text": "投資政策的描述,通常包括:甲.投資目標;乙.可採行的投資策略;丙.投資限制;丁.選股準則",
+    "options": [
       "僅甲、乙",
+      "僅甲、乙、丙",
       "僅甲、乙、丁",
-      "甲、乙、丙、丁皆可"
+      "甲、乙、丙、丁"
     ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 34,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 35,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q035.webp",
-    "answer": "A",
-    "text": "境外基金管理機構得在國內委任多少個總代理人代理其銷售基金？",
-    "options": [
-      "限一個",
-      "限二個",
-      "限五個",
-      "沒有個數限制"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 35,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 36,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q036.webp",
-    "answer": "D",
-    "text": "欲擔任境外基金總代理人的投顧公司，其實收資本額須達新台幣多少元？",
-    "options": [
-      "1,000萬元",
-      "3,000萬元",
-      "5,000萬元",
-      "7,000萬元"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 36,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 37,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q037.webp",
-    "answer": "D",
-    "text": "有關境外基金銷售機構之資格，何者錯誤？",
-    "options": [
-      "銀行可擔任境外基金之銷售機構，辦理募集及銷售業務",
-      "投顧事業若最近一年會計年度經會計師查核簽證之財務報告每股淨值不低於面額，即可擔任境外基金銷售機構",
-      "最近二年未曾因辦理境外基金或投信基金業務受一定之處分",
-      "證券經紀商不得擔任境外基金銷售機構，辦理募集與銷售業務"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項",
-    "verified_from_image": true,
-    "original_index": 37,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 38,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q038.webp",
     "answer": "B",
-    "text": "境外基金機構之總代理人應於何時公告所代理境外基金之單位淨資產價值？",
-    "options": [
-      "每星期第一營業日",
-      "每一營業日",
-      "應即時公告",
-      "每個月公告一次"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 38,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "section": "9.1 基金投資組合的管理流程",
+    "page": 1,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 39,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q039.webp",
-    "answer": "D",
-    "text": "下列何者得擔任境外基金之總代理人？甲、證券投資信託事業；乙、證券投資顧問事業；丙、證券經紀商；丁、信託業",
-    "options": [
-      "僅乙、丙",
-      "僅甲、乙",
-      "僅甲、丁",
-      "甲、乙、丙皆可"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 39,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 40,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q040.webp",
-    "answer": "D",
-    "text": "下列何者為申報在臺銷售的境外基金可投資的項目？",
-    "options": [
-      "商品現貨",
-      "不動產",
-      "黃金",
-      "大陸地區有價證券"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 40,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 41,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q041.webp",
-    "answer": "D",
-    "text": "「鼓勵境外基金深耕計畫」之評估面向為何？",
-    "options": [
-      "提高境外基金機構在臺投資，包括設立據點、投入技術與人力",
-      "增加我國資產管理規模",
-      "提升對我國資產管理人才之培訓",
-      "選項（A）（B）（C）皆是"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 41,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 42,
-    "chapter": "第五章",
-    "source": "圖片",
-    "image": "assets/q042.webp",
-    "answer": "A",
-    "text": "依照境外基金管理辦法規定，投顧事業擔任境外基金之總代理，其代理之個別基金必須成立滿幾年？",
-    "options": [
-      "1年",
-      "2年",
-      "3年",
-      "5年"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 42,
-    "answer_review": "官方法規核實",
-    "answer_review_note": "依境外基金管理辦法第23條第1項第7款，境外基金原則上須成立滿一年；部分基金可依例外免受限制。來源：https://law.fsc.gov.tw/LawContent.aspx?id=FL036585"
-  },
-  {
-    "id": 43,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q043.webp",
-    "answer": "C",
-    "text": "下列何種基金採取被動式管理策略？",
-    "options": [
-      "組合型基金",
-      "保本型基金",
-      "指數型基金",
-      "能源基金"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 43,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 44,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q044.webp",
-    "answer": "B",
-    "text": "下列何者不是指數型基金的優點？",
-    "options": [
-      "投資人可免除選股、選基金的煩惱",
-      "週轉率較高",
-      "管理費較低",
-      "管理策略不會因為更換基金經理人而有不同"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 44,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 45,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q045.webp",
-    "answer": "D",
-    "text": "下列有關保本型基金的敘述，何者正確？",
-    "options": [
-      "保本型基金因為有保本的設計，所以不會產生投資虧損",
-      "保本率愈高，參與率就愈高",
-      "通常沒有到期期間的設計",
-      "投資人提前贖回無法獲得本金的保證"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 45,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 46,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q046.webp",
-    "answer": "D",
-    "text": "下列有關國內組合型基金的敘述，何者錯誤？",
-    "options": [
-      "投資標的是以其他的共同基金為主",
-      "可分散單一經理人的風險",
-      "每一組合型基金至少應投資5個以上的子基金",
-      "每個子基金的最高投資上限不得超過該組合型基金淨值的20%"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 46,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 47,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q047.webp",
-    "answer": "B",
-    "text": "下列有關國內傘型基金的敘述，何者錯誤？",
-    "options": [
-      "若其中有1檔子基金未能發行成功，則該傘型基金即無法成立",
-      "子基金數不得超過5檔",
-      "基金間不得有自動轉換機制",
-      "子基金各自有獨立的淨值與規模"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 47,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 48,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q048.webp",
-    "answer": "D",
-    "text": "下列何者不利於黃金基金的績效表現？",
-    "options": [
-      "爆發金融危機",
-      "爆發戰爭",
-      "通貨膨脹",
-      "強勢美元"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 48,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 49,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q049.webp",
-    "answer": "B",
-    "text": "下列何者不屬於主題式基金？",
-    "options": [
-      "高股息基金",
-      "生技基金",
-      "AI基金",
-      "ESG基金"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 49,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 50,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q050.webp",
-    "answer": "C",
-    "text": "下列何者不是ESG所涵蓋的議題？",
-    "options": [
-      "環境保護",
-      "公司治理",
-      "政府效能",
-      "企業社會責任"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 50,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 51,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q051.webp",
-    "answer": "B",
-    "text": "下列有關期貨契約的敘述，何者正確？",
-    "options": [
-      "是一種客製化的契約",
-      "在期貨交易所掛牌交易",
-      "只有期貨賣方需繳納保證金",
-      "投資人保證金餘額低於原始保證金時會收到期貨經紀商的追繳通知"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 51,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 52,
-    "chapter": "第六章",
-    "source": "圖片",
-    "image": "assets/q052.webp",
-    "answer": "D",
-    "text": "下列有關期貨信託基金的敘述，何者錯誤？",
-    "options": [
-      "可向投資人收取績效費",
-      "可以投資期貨相關商品",
-      "可追求絕對報酬",
-      "投資風險一定會高於一般股票型基金"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 52,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 53,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q053.webp",
-    "answer": "C",
-    "text": "下列有關ETF的敘述何者有誤？",
-    "options": [
-      "ETF在證券交易所掛牌交易",
-      "ETF屬被動式管理的基金商品",
-      "發行後受益權單位數量即固定不變",
-      "適合小額投資人投資"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 53,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 54,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q054.webp",
-    "answer": "B",
-    "text": "ETF的哪一項特性與開放型基金類似？",
-    "options": [
-      "在證券交易所掛牌交易",
-      "具有創造與贖回的機制",
-      "發行後受益權單位數量固定不變",
-      "交易價格以市場價格為準"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 54,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 55,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q055.webp",
-    "answer": "D",
-    "text": "在台灣，追蹤國外指數的ETF，漲跌幅限制為：",
-    "options": [
-      "5%",
-      "10%",
-      "20%",
-      "無限制"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 55,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 56,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q056.webp",
-    "answer": "B",
-    "text": "元大台灣50基金的漲跌幅限制為：",
-    "options": [
-      "5%",
-      "10%",
-      "20%",
-      "無限制"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 56,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 57,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q057.webp",
-    "answer": "B",
-    "text": "在台灣，除債券ETF外，一般ETF的證券交易稅為：",
-    "options": [
-      "千分之1.425",
-      "千分之1",
-      "千分之3",
-      "無證券交易稅"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 57,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 58,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q058.webp",
-    "answer": "D",
-    "text": "在台灣，債券ETF的證券交易稅為：",
-    "options": [
-      "千分之1.425",
-      "千分之1",
-      "千分之3",
-      "無證券交易稅"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 58,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 59,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q059.webp",
-    "answer": "B",
-    "text": "下列有關ETF與指數型基金的比較，何者有誤？",
-    "options": [
-      "指數型基金屬於開放型基金，投資人必須直接向投信公司或其代銷機構申購或贖回",
-      "兩者交易價格均以基金淨值為準",
-      "ETF的管理費低於指數型基金",
-      "ETF的績效表現通常較貼近標的指數"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 59,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 60,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q060.webp",
-    "answer": "C",
-    "text": "下列有關國外成分股ETF和境外ETF的比較，何者有誤？",
-    "options": [
-      "兩者交易幣別均為新台幣",
-      "兩者均沒有漲跌幅限制",
-      "兩者的交易單位均為100單位",
-      "兩者均在台灣證券交易所掛牌交易"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 60,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 61,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q061.webp",
-    "answer": "C",
-    "text": "元大台灣50正2的每日最大漲跌幅限制為：",
-    "options": [
-      "5%",
-      "10%",
-      "20%",
-      "無限制"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項",
-    "verified_from_image": true,
-    "original_index": 61,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 62,
-    "chapter": "第七章",
-    "source": "圖片",
-    "image": "assets/q062.webp",
-    "answer": "D",
-    "text": "債券ETF的最近30個營業日平均規模低於多少元即達下市門檻？",
-    "options": [
-      "2,000萬元",
-      "5,000萬元",
-      "1億元",
-      "2億元"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 62,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 63,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q063.webp",
-    "answer": "A",
-    "text": "下列何者不屬於資產管理業務？",
-    "options": [
-      "證券經紀業務",
-      "共同基金業務",
-      "代客操作業務",
-      "A、B、C選項皆為資產管理業務"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 63,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "證券經紀屬交易中介，非資產管理；A。"
-  },
-  {
-    "id": 64,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q064.webp",
-    "answer": "D",
-    "text": "下列有關共同基金與代客操作業務的比較，何者有誤？",
-    "options": [
-      "兩者皆為資產管理業務",
-      "兩者皆屬投信公司的業務範圍",
-      "代客操作業務的門檻高於共同基金",
-      "兩者皆屬客製化服務"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 64,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 65,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q065.webp",
-    "answer": "C",
-    "text": "下列何者非為資產管理業務對投資人的好處？",
-    "options": [
-      "可彌補投資人專業能力的不足",
-      "可有效分散風險",
-      "可保證投資人的獲利",
-      "可作為跨國投資的管道"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 65,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 66,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q066.webp",
-    "answer": "B",
-    "text": "下列何者不是投信公司的業務？",
-    "options": [
-      "共同基金業務",
-      "證券經紀業務",
-      "代客操作業務",
-      "擔任境外基金的總代理人"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 66,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 67,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q067.webp",
-    "answer": "A",
-    "text": "下列何者不是投顧公司的業務？",
-    "options": [
-      "共同基金業務",
-      "提供證券投資相關之研究分析意見或建議",
-      "代客操作業務",
-      "擔任境外基金的總代理人"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 67,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 68,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q068.webp",
-    "answer": "D",
-    "text": "下列有關投信公司與投顧公司的比較，何者有誤？",
-    "options": [
-      "兩者可相互兼營彼此的業務",
-      "兩者皆能擔任境外基金的總代理人",
-      "兩者皆能從事代客操作業務",
-      "兩者皆能發行共同基金"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 68,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 69,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q069.webp",
-    "answer": "B",
-    "text": "下列有關信託制度與共同基金的比較，何者有誤？",
-    "options": [
-      "信託制度為信託業者的業務，共同基金為投信公司的業務",
-      "兩者均為標準化的資產管理業務",
-      "信託制度的受益人可以由委託人指定，共同基金的受益人為投資人本身",
-      "信託制度可指定資金用途，共同基金則無"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 69,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 70,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q070.webp",
-    "answer": "D",
-    "text": "下列何者不屬於金融信託的範疇？",
-    "options": [
-      "代客操作業務",
-      "集合管理運用帳戶業務",
-      "共同信託基金業務",
-      "不動產投資信託基金"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 70,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 71,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q071.webp",
-    "answer": "D",
-    "text": "下列何者不屬於中華郵政公司的業務？",
-    "options": [
-      "郵政業務",
-      "儲匯業務",
-      "壽險業務",
-      "企業放款業務"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 71,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 72,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q072.webp",
-    "answer": "A",
-    "text": "下列何者不在政府四大基金之內？",
-    "options": [
-      "國民年金保險基金",
-      "勞保基金",
-      "郵政儲金",
-      "公務人員退撫基金"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 72,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 73,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q073.webp",
-    "answer": "C",
-    "text": "退休基金的操作原則不包括何者？",
-    "options": [
-      "安全性",
-      "收益性",
-      "套利性",
-      "流動性"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 73,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 74,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q074.webp",
-    "answer": "C",
-    "text": "在台灣，共同基金是由投信公司發行何種有價證券向投資大眾募集資金？",
-    "options": [
-      "債券",
-      "存託憑證",
-      "受益憑證",
-      "受益證券"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 74,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 75,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q075.webp",
-    "answer": "D",
-    "text": "在共同基金的發行架構中，何者沒有參與其中？",
-    "options": [
-      "投信公司",
-      "基金保管機構",
-      "投資人",
-      "投顧公司"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 75,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 76,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q076.webp",
-    "answer": "B",
-    "text": "在共同基金的發行架構中，何者為受託人的身分？",
-    "options": [
-      "投信公司",
-      "基金保管機構",
-      "投資人",
-      "基金經理人"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 76,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 77,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q077.webp",
-    "answer": "C",
-    "text": "在共同基金的發行架構中，何者為受益人的身分？",
-    "options": [
-      "投信公司",
-      "基金保管機構",
-      "投資人",
-      "基金經理人"
-    ],
-    "review_status": "2026-10-22 已對照原始題目圖片確認題幹及 A～D 選項；答案仍沿用原教材索引，尚未全部獨立驗證",
-    "verified_from_image": true,
-    "original_index": 77,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 78,
-    "chapter": "第一章",
-    "source": "圖片補充",
-    "image": "assets/q078.webp",
-    "answer": "B",
-    "text": "下列何者不是投資共同基金的好處？",
-    "options": [
-      "分散風險",
-      "保證獲利",
-      "受益憑證",
-      "將投資觸角擴及海外"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項",
-    "verified_from_image": true,
-    "original_index": 78,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 79,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 1,
-    "image": "assets/q079.webp",
-    "answer": "B",
-    "text": "下列有關開放型基金與封閉型基金的比較，何者有誤？",
-    "options": [
-      "兩者皆由投信公司發行",
-      "開放型基金以市價交易、封閉型基金以淨值交易",
-      "開放型基金是向投信公司申購、封閉型基金在交易所掛牌交易",
-      "開放型基金沒有折溢價的問題、封閉型基金有折溢價的問題"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 1,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 80,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
+    "id": 902,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第1頁",
     "sourceIndex": 2,
-    "image": "assets/q080.webp",
-    "answer": "C",
-    "text": "下列何種基金在發行後，在集中市場掛牌交易？",
+    "text": "下列有關策略性資產配置的描述何者有誤?",
     "options": [
-      "開放型基金",
-      "保本型基金",
-      "封閉型基金",
-      "平衡型基金"
+      "通常會參考各資產的過去報酬表現來決定",
+      "通常須參考投資人的期望報酬來決定",
+      "通常須參考投資人的風險容忍程度來決定",
+      "通常須參考投資人對未來的預估來決定"
     ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 2,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "answer": "D",
+    "section": "9.1 基金投資組合的管理流程",
+    "page": 1,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 81,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
+    "id": 903,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第2頁",
     "sourceIndex": 3,
-    "image": "assets/q081.webp",
-    "answer": "C",
-    "text": "股票型基金係指投資股票總額應達基金淨值多少百分比以上之共同基金？",
+    "text": "當市場效率假說成立下,共同基金提供給投資人的價值不包括:",
     "options": [
-      "50%",
-      "60%",
-      "70%",
-      "80%"
+      "風險分散",
+      "節稅",
+      "滿足投資人特殊需求",
+      "超額報酬"
     ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 3,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "answer": "D",
+    "section": "9.2 市場效率性對基金管理策略的影響",
+    "page": 2,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 82,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
+    "id": 904,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第2頁",
     "sourceIndex": 4,
-    "image": "assets/q082.webp",
-    "answer": "B",
-    "text": "以股價淨值比或本益比較低的股票為投資標的之基金為：",
+    "text": "若目前之證券價格已充分反應過去的價格或報酬率所提供的各種資訊,則何種效率市場假說必成說?",
     "options": [
-      "中小型基金",
-      "價值型基金",
-      "中概股基金",
-      "指數型基金"
+      "強式",
+      "半強式",
+      "弱式",
+      "選項(A)、(B)、(C)皆是"
     ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 4,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "answer": "C",
+    "section": "9.2 市場效率性對基金管理策略的影響",
+    "page": 2,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 83,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
+    "id": 905,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第2頁",
     "sourceIndex": 5,
-    "image": "assets/q083.webp",
-    "answer": "C",
-    "text": "台灣境內非投資等級債券基金投資所在國之國家評等等級未達BBB/Baa2級者，投資該國之政府債券及其他債券總金額，不得超過基金淨值之：",
-    "options": [
-      "10%",
-      "20%",
-      "30%",
-      "40%"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 5,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 84,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 6,
-    "image": "assets/q084.webp",
-    "answer": "C",
-    "text": "境內非投資等級債券基金可投資於符合美國Rule 144A規定之債券，惟投資金額不得超過基金淨值的：",
-    "options": [
-      "10%",
-      "20%",
-      "30%",
-      "40%"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 6,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 85,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 7,
-    "image": "assets/q085.webp",
-    "answer": "B",
-    "text": "債券型基金主要以政府公債、公司債、金融債券等債券商品為投資標的，且投資組合之加權平均存續期間須達多少年以上（基金成立未滿3個月不在此限）？",
-    "options": [
-      "半年",
-      "1年",
-      "2年",
-      "3年"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 7,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 86,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 8,
-    "image": "assets/q086.webp",
-    "answer": "A",
-    "text": "下列何種基金又稱為停泊基金 ?",
-    "options": [
-      "貨幣市場基金",
-      "債券型基金",
-      "股票型基金",
-      "平衡型基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 8,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 87,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 9,
-    "image": "assets/q087.webp",
-    "answer": "C",
-    "text": "台灣境內貨幣市場基金運用在銀行存款、短期票券與附買回交易之總金額需達基金淨資產價值之多少百分比以上？",
-    "options": [
-      "50%",
-      "60%",
-      "70%",
-      "80%"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 9,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 88,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 10,
-    "image": "assets/q088.webp",
-    "answer": "D",
-    "text": "台灣境內貨幣市場基金投資於有價證券僅限於到期期間僅剩1年內之債券（附買回交易不在此限）；且投資組合之加權平均存續期間不得大於多少天？",
-    "options": [
-      "60天",
-      "90天",
-      "120天",
-      "180天"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 10,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 89,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 11,
-    "image": "assets/q089.webp",
-    "answer": "D",
-    "text": "下列何種基金的投資標的會分散於股票市場與債券市場 ?",
-    "options": [
-      "積極成長型基金",
-      "成長型基金",
-      "收益型基金",
-      "平衡型基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 11,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 90,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 12,
-    "image": "assets/q090.webp",
-    "answer": "D",
-    "text": "下列何種基金比較屬於收益型基金的屬性 ?",
-    "options": [
-      "債券型基金",
-      "貨幣市場基金",
-      "特別股基金",
-      "以上皆是"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 12,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "債券、貨幣市場及特別股均可能偏向收益訴求，D。"
-  },
-  {
-    "id": 91,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 13,
-    "image": "assets/q091.webp",
-    "answer": "B",
-    "text": "一般債券型基金投資非投資等級債券的比重不得超過基金淨資產價值的多少百分比 ?",
-    "options": [
-      "10%",
-      "20%",
-      "30%",
-      "40%"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 13,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 92,
-    "chapter": "第二章",
-    "source": "PDF 2(6)",
-    "sourceIndex": 14,
-    "image": "assets/q092.webp",
-    "answer": "D",
-    "text": "多重資產型基金的投資標的可分散於各種不同類型的資產，惟對單一資產的投資上限為基金淨值的多少百分比？",
-    "options": [
-      "30%",
-      "50%",
-      "60%",
-      "70%"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 14,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 93,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 1,
-    "image": "assets/q093.webp",
-    "answer": "D",
-    "text": "下列何者不是投資共同基金的收益來源?",
-    "options": [
-      "基金配息收入",
-      "資本利得",
-      "匯兌收益",
-      "利差收益"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 1,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 94,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 2,
-    "image": "assets/q094.webp",
-    "answer": "A",
-    "text": "配息後基金淨值等於：",
-    "options": [
-      "配息前基金淨值 - 配息金額",
-      "配息前基金淨值 + 配息金額",
-      "配息前基金淨值 × 配息金額",
-      "配息前基金淨值 ÷ 配息金額"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 2,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 95,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 3,
-    "image": "assets/q095.webp",
-    "answer": "D",
-    "text": "有關基金配息的敘述，何者有誤 ?",
-    "options": [
-      "包括現金分配及轉入基金再投資兩種",
-      "轉入基金再投資的方式會使投資人持有基金的單位數增加",
-      "配息後基金淨值 =配息前基金淨值 - 配息金額",
-      "高配息基金的報酬率愈高"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 3,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 96,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 4,
-    "image": "assets/q096.webp",
-    "answer": "D",
-    "text": "投信公司公告共同基金每單位淨值的規定為何 ?",
-    "options": [
-      "應於每週公告共同基金的每單位淨值",
-      "應於每一營業日公告前二個營業日共同基金的每單位淨值",
-      "應於每一營業日公告當日共同基金的每單位淨值",
-      "應於每一營業日公告前一個營業日共同基金的每單位淨值"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 4,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 97,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 5,
-    "image": "assets/q097.webp",
-    "answer": "C",
-    "text": "下列何者不屬於系統風險 ?",
-    "options": [
-      "利率風險",
-      "匯率風險",
-      "流動性風險",
-      "通貨膨脹風險"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 5,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 98,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 6,
-    "image": "assets/q098.webp",
-    "answer": "D",
-    "text": "何者又稱為購買力風險 ?",
-    "options": [
-      "利率風險",
-      "匯率風險",
-      "流動性風險",
-      "通貨膨脹風險"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 6,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 99,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 7,
-    "image": "assets/q099.webp",
-    "answer": "D",
-    "text": "下列有關利率風險的敘述，何者有誤？",
-    "options": [
-      "屬系統風險的一種",
-      "當利率處於高檔時不利股票型基金的淨值表現",
-      "利率下跌有利債券型基金的淨值表現",
-      "債券型基金的利率風險低於貨幣市場基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 7,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 100,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 8,
-    "image": "assets/q100.webp",
-    "answer": "B",
-    "text": "下列有關匯率風險的敘述，何者有誤？",
-    "options": [
-      "投資外幣計價基金將會產生匯兌損益",
-      "投資外幣計價基金時，外幣相對新台幣貶值將會產生匯兌收益",
-      "投資新台幣計價基金時，外幣相對新台幣貶值將會產生匯兌損失",
-      "投資人應選擇以強勢貨幣為計價幣別的共同基金"
-    ],
-    "review_status": "已於 2026-10-22 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 8,
-    "verified_from_user_text": true,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "外幣相對新台幣貶值，外幣計價資產換回台幣減少；B敘述顛倒。D屬投資建議，不應視為無條件保證。"
-  },
-  {
-    "id": 101,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 9,
-    "image": "assets/q101.webp",
-    "answer": "B",
-    "text": "何者係指公司無法清償債務利息或本金的風險 ?",
-    "options": [
-      "利率風險",
-      "違約風險",
-      "流動性風險",
-      "通貨膨脹風險"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 9,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 102,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 10,
-    "image": "assets/q102.webp",
-    "answer": "C",
-    "text": "何者係指投資人所持金融資產不易變現的風險 ?",
-    "options": [
-      "利率風險",
-      "違約風險",
-      "流動性風險",
-      "通貨膨脹風險"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 10,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 103,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 11,
-    "image": "assets/q103.webp",
-    "answer": "C",
-    "text": "下列有關流動性風險的敘述，何者有誤？",
-    "options": [
-      "又稱變現風險",
-      "共同基金持有的流動性資產愈多，投資該共同基金的流動性風險愈小",
-      "由於隨時可向投信公司贖回，所以投資共同基金沒有流動性風險",
-      "過去國內法令曾要求投信公司就每1檔共同基金之資產應持有5%以上之流動性資產"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 11,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 104,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 12,
-    "image": "assets/q104.webp",
-    "answer": "D",
-    "text": "共同基金是資產管理業務，投資人將資金委由專業的基金經理人管理，在基金受益權與管理權分離下，便容易產生何種風險？",
-    "options": [
-      "利率風險",
-      "違約風險",
-      "流動性風險",
-      "代理風險"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 12,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 105,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 13,
-    "image": "assets/q105.webp",
-    "answer": "B",
-    "text": "投信公司應記錄內部人員申購或贖回自己公司所發行的基金之情形，並於次月幾日前向投信投顧公會申報？",
-    "options": [
-      "5日",
-      "10日",
-      "15日",
-      "20日"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 13,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 106,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 14,
-    "image": "assets/q106.webp",
-    "answer": "A",
-    "text": "下列何者是衡量總風險的指標？",
-    "options": [
-      "報酬率標準差",
-      "β係數",
-      "風險值",
-      "變異係數"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 14,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 107,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 15,
-    "image": "assets/q107.webp",
-    "answer": "B",
-    "text": "下列何者是衡量系統風險的指標？",
-    "options": [
-      "報酬率標準差",
-      "β係數",
-      "風險值",
-      "變異係數"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 15,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 108,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 16,
-    "image": "assets/q108.webp",
-    "answer": "C",
-    "text": "計算β係數時不一定會用到下列何種資料，亦即無該資料也可以算出β係數？",
-    "options": [
-      "個別基金報酬率與大盤指數的共變異數",
-      "大盤指數的變異數",
-      "個別基金報酬率標準差",
-      "個別基金報酬率與大盤指數的各期報酬率資料"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 16,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "β可用個別資產與市場報酬共變異數除以市場變異數計算，不必使用個別基金標準差，C。"
-  },
-  {
-    "id": 109,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 17,
-    "image": "assets/q109.webp",
-    "answer": "D",
-    "text": "下列何種基金的實際報酬率會較高 :",
-    "options": [
-      "股票型基金",
-      "債券型基金",
-      "貨幣市場基金",
-      "不一定"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 17,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "不同時段及市場條件下實際報酬不固定，D。"
-  },
-  {
-    "id": 110,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 18,
-    "image": "assets/q110.webp",
-    "answer": "A",
-    "text": "共同基金的變異係數等於：",
-    "options": [
-      "報酬率標準差 ÷ 預期報酬率",
-      "預期報酬率 ÷ 報酬率標準差",
-      "報酬率標準差 × 預期報酬率",
-      "報酬率標準差 - 預期報酬率"
-    ],
-    "review_status": "已對照原始圖片核對題幹與四個選項（本輪第101～110題）",
-    "verified_from_image": true,
-    "original_index": 18,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 111,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 19,
-    "image": "assets/q111.webp",
-    "answer": "B",
-    "text": "下列有關共同基金的選擇,何者有誤 ?",
-    "options": [
-      "選擇共同基金時，應同時考量報酬與風險",
-      "投資人應選擇預期報酬率較高的共同基金",
-      "應選擇變異係數較小的共同基金",
-      "如果共同基金之間沒有相同的預期報酬率或風險可資比較，可使用變異係數作為簡單的評估工具"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 19,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 112,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 20,
-    "image": "assets/q112.webp",
-    "answer": "A",
-    "text": "下列何者通常不是基金公司所定義的本金 ?",
-    "options": [
-      "股利收入",
-      "已實現資本利得",
-      "累積未分配收益",
-      "原始投資金額"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 20,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 113,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 21,
-    "image": "assets/q113.webp",
-    "answer": "C",
-    "text": "基金公司應揭露近多少個月內由本金支付配息的相關資料(如配息組成項目表)供投資人查詢, 確保投資人 的權益 ?",
-    "options": [
-      "3個月",
-      "6個月",
-      "12個月",
-      "24個月"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 21,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 114,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 22,
-    "image": "assets/q114.webp",
-    "answer": "C",
-    "text": "下列有關「 收益平準金」機制的敘述，何者錯誤 ?",
-    "options": [
-      "該機制可讓基金配息不受新投資人申購影響",
-      "會將新投資人申購的部分本金拿來配息",
-      "會從每筆申購金額中,依距離下次配息日的時間為比率，提撥配息，愈早申購提撥比率愈高",
-      "任何涉及由收益平準金支出的部分可能導致原始投資金額減損"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 22,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 115,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 23,
-    "image": "assets/q115.webp",
-    "answer": "D",
-    "text": "投資人以新台幣300,000元投資以美元計價的美國基金，假設申購時基金淨值為10美元，美元匯率為30 (NTD/USD)，半年後贖回，贖回時基金淨值為12美元，美元匯率貶值至28.5 (NTD/USD)，則其匯兌損益為：",
-    "options": [
-      "有新台幣15,000元的匯兌收入",
-      "有新台幣15,000元的匯兌損失",
-      "有新台幣18,000元的匯兌收入",
-      "有新台幣18,000元的匯兌損失"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 23,
-    "verified_from_user_text": true,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "300000/30=10000美元；10美元買入1000單位；贖回12000美元；按贖回金額衡量匯率影響=12000×(28.5−30)=−18000元，D。注意若按原始本金衡量會是−15000元，需說明口徑。"
-  },
-  {
-    "id": 116,
-    "chapter": "第三章",
-    "source": "PDF 3(6)",
-    "sourceIndex": 24,
-    "image": "assets/q116.webp",
-    "answer": "D",
-    "text": "依《證券投資信託及顧問法》規定，若有一投信公司經理人意圖為自己或第三人不法之利益，從事違背職務之行為，致生損害基金資產，且其因犯罪獲取之財物或財產上利益金額達新台幣1億元以上，則下列處罰何者正確？",
-    "options": [
-      "處3年以上10年以下有期徒刑，得併科新台幣1,000萬元以上2億元以下罰金",
-      "處5年以上10年以下有期徒刑，得併科新台幣1,000萬元以上2億元以下罰金",
-      "處5年以上有期徒刑，得併科新台幣2,500萬元以上5億元以下罰金",
-      "處7年以上有期徒刑，得併科新台幣2,500萬元以上5億元以下罰金"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 24,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 117,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 1,
-    "image": "assets/q117.webp",
-    "answer": "D",
-    "text": "下列何種基金的募集與發行採申報生效制？",
-    "options": [
-      "債券型基金",
-      "股票型基金",
-      "保本型基金",
-      "A、B、C選項皆是"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 1,
-    "answer_review": "有條件核實",
-    "answer_review_note": "募集處理準則第12條原則採申報生效制，股票、債券、保本型基金原則適用，但仍有特定案件需申請核准的例外。教材D可保留，須注意題目未列例外。",
-    "answer_review_source": "https://law.fsc.gov.tw/LawContent.aspx?id=FL032782"
-  },
-  {
-    "id": 118,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 2,
-    "image": "assets/q118.webp",
-    "answer": "C",
-    "text": "下列敘述何者有誤 ?",
-    "options": [
-      "新設立投信公司所募集的首檔共同基金應採申請核准制",
-      "保本型基金的募集與發行應採申報生效制",
-      "投資國外的平衡型基金應採申請核准制",
-      "貨幣市場基金的募集與發行應採申報生效制"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 2,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 119,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 3,
-    "image": "assets/q119.webp",
-    "answer": "B",
-    "text": "投信公司採申報生效制發行基金時，應取得投信投顧公會的審查意見書,若是投資國內的基金,於金管會 收到申報書即日起屆滿幾個營業日生效 ?",
-    "options": [
-      "7個營業日",
-      "12個營業日",
-      "20個營業日",
-      "30個營業日"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 3,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 120,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 4,
-    "image": "assets/q120.webp",
-    "answer": "A",
-    "text": "當投信公司取得營業執照之後，除他業兼營投信業務者外,. 應於何時申請募集符合規定之共同基金 ?",
-    "options": [
-      "1個月內",
-      "2個月內",
-      "3個月內",
-      "4個月內"
-    ],
-    "review_status": "已逐題對照原始圖片核對題幹與四個選項；答案依教材答案索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 4,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 121,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 5,
-    "image": "assets/q121.webp",
-    "answer": "D",
-    "text": "當投信公司取得營業執照之後,除他業兼營投信業務者外, 應於1個月內申請募集符合規定之共同基金,共 同基金最低成立金額為 :",
-    "options": [
-      "新台幣2億元",
-      "新台幣5億元",
-      "新台幣10億元",
-      "新台幣20億元"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 5,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 122,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 6,
-    "image": "assets/q122.webp",
-    "answer": "A",
-    "text": "共同基金的追加募集案件,申報生效期間為 :",
-    "options": [
-      "7個營業日",
-      "12個營業日",
-      "20個營業日",
-      "30個營業日"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 6,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 123,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 7,
-    "image": "assets/q123.webp",
-    "answer": "C",
-    "text": "投信公司為使投資人在投資前能充分瞭解該共同基金所製作的刊物為 :",
-    "options": [
-      "投資分析手冊",
-      "風險預告書",
-      "公開說明書",
-      "致受益人報告書"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 7,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 124,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 8,
-    "image": "assets/q124.webp",
-    "answer": "C",
-    "text": "基金公開說明書之內容有虛偽或隱匿之記載. 最高可處幾年以下之有期徒刑 ?",
-    "options": [
-      "3年",
-      "5年",
-      "7年",
-      "10年"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 8,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 125,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 9,
-    "image": "assets/q125.webp",
-    "answer": "A",
-    "text": "有關基金保管之敘述,何者有誤 ?",
-    "options": [
-      "基金保管機構是基於「委任」關係,擔任證券投資信託契約受託人",
-      "投信公司僅負責共同基金的操作與管理,本身並不經手共同基金的資產",
-      "投信公司管理的基金資產，應獨立於投信公司及基金保管機構之自有財產",
-      "基金保管機構應按基金帳戶別，獨立設帳保管基金資產"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 9,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 126,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 10,
-    "image": "assets/q126.webp",
-    "answer": "D",
-    "text": "有關基金運用資產之規範,何者有誤 ?",
-    "options": [
-      "不得投資於未上市、未上櫃股票",
-      "不得從事證券信用交易",
-      "不得為放款或提供擔保",
-      "不得從事衍生性金融商品操作"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 10,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 127,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 11,
-    "image": "assets/q127.webp",
-    "answer": "B",
-    "text": "除指數型基金或指數股票型基金外, 每一基金投資於任一上市或上櫃公司股票及公司債或金融債券之總金 額,不得超過本基金淨資產價值之",
-    "options": [
-      "5%",
-      "10%",
-      "20%",
-      "30%"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 11,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 128,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 12,
-    "image": "assets/q128.webp",
-    "answer": "B",
-    "text": "每一基金投資於任一公司所發行無擔保公司債之總額.不得超過該公司所發行無擔保公司債總額之 :",
-    "options": [
-      "5%",
-      "10%",
-      "20%",
-      "30%"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 12,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 129,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 13,
-    "image": "assets/q129.webp",
-    "answer": "B",
-    "text": "除指數型基金或指數股票型基金外, 每一基金投資於任一公司發行、保證或背書之短期票券及有價證券總 金額，不得超過本基金淨資產價值之 :",
-    "options": [
-      "5%",
-      "10%",
-      "20%",
-      "30%"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 13,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 130,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 14,
-    "image": "assets/q130.webp",
-    "answer": "A",
-    "text": "為避險需要, 共同基金每營業日持有未沖銷空頭部位之期貨契約總市值加計買進選擇權賣權、賣出選擇權 買權及為避險需要之金融商品契約之總( 名目 ) 價值不得超過 :",
-    "options": [
-      "該基金所持有之相對應有價證券總市值",
-      "該基金所持有之相對應有價證券總市值的2倍",
-      "該基金所持有之相對應有價證券總市值的3倍",
-      "該基金所持有之相對應有價證券總市值的40%"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 14,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 131,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 15,
-    "image": "assets/q131.webp",
-    "answer": "D",
-    "text": "為增加投資效率 , 共同基金從事衍生性金融商品交易之風險暴露,除槓桿型及反向型ETF外 , 每營業日持 有未沖銷多、空頭部位之期貨契約總市值、選擇權契約總 ( 名目 ) 價值及為增加投資效率或避險需要之金融 商品契約之總 ( 名目 ) 價值、匯率遠期交易及匯率交換契約總( 名目 ) 價值合計數不得超過該基金淨資產價 值之:",
-    "options": [
-      "10%",
-      "20%",
-      "30%",
-      "40%"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 15,
-    "answer_review": "官方法規核實",
-    "answer_review_note": "證券投資信託基金從事證券相關商品交易應行注意事項明定：除槓桿型及反向型ETF外，增加投資效率的風險暴露原則上不得超過淨資產40%，答案D。",
-    "answer_review_source": "https://law.fsc.gov.tw/LawContent.aspx?id=FL032966"
-  },
-  {
-    "id": 132,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 16,
-    "image": "assets/q132.webp",
-    "answer": "C",
-    "text": "下列何者可能無法投資私募基金 ?",
-    "options": [
-      "銀行",
-      "保險公司",
-      "具備充分之金融商品專業知識或交易經驗之任何國內外自然人",
-      "總資產超過新台幣5,000萬元之法人"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 16,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 133,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 17,
-    "image": "assets/q133.webp",
-    "answer": "D",
-    "text": "有關私募基金的操作規範,何者有誤 ?",
-    "options": [
-      "不得從事證券相關商品以外之交易",
-      "不得為放款",
-      "不得投資《證券交易法》第6條規定以外之有價證券",
-      "得從事證券相關商品以外之交易"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 17,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 134,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 18,
-    "image": "assets/q134.webp",
-    "answer": "C",
-    "text": "有關單筆投資與定期定額投資的比較,何者有誤 ?",
-    "options": [
-      "定期定額投資具有平均投資成本的效果",
-      "在多頭行情且相同投資金額的情況下 , 單筆投資所能獲得的報酬高於定期定額投資",
-      "定期定額投資的單位投資成本一定低於單筆投資",
-      "投資期間愈長，定期定額投資的財富累積效果愈顯著"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 18,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 135,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 19,
-    "image": "assets/q135.webp",
-    "answer": "C",
-    "text": "有關定期不定額投資與定期定額投資的比較,何者有誤 ?",
-    "options": [
-      "兩者都具有平均投資成本的效果",
-      "在相同期間下，定期不定額投資單位投資成本一定低於定期定額投資",
-      "兩者都可達到「逢高減碼、逢低加碼」的投資原則",
-      "兩者都具有財富累積效果"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 19,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 136,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 20,
-    "image": "assets/q136.webp",
-    "answer": "B",
-    "text": "有關共同基金贖回流程，何者有誤 ?",
-    "options": [
-      "投資人想要贖回共同基金,可向原投信公司或代銷機構申請贖回",
-      "贖回價款多以贖回申請日當天的淨值計算",
-      "投資台灣的境內股票型基金,付款日通常為贖回申請日之次3個營業日",
-      "貨幣市場基金的付款日多為贖回申請日之次一營業日"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 20,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 137,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 21,
-    "image": "assets/q137.webp",
-    "answer": "A",
-    "text": "封閉型基金的證券交易稅為 :",
-    "options": [
-      "1‰",
-      "1.425‰",
-      "3‰",
-      "無證券交易稅"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 21,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 138,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 22,
-    "image": "assets/q138.webp",
-    "answer": "D",
-    "text": "下列何種費用不會從基金淨值中扣除 ?",
-    "options": [
-      "公開說明書的印製費用",
-      "管理費",
-      "保管費",
-      "A、B、C選項皆是"
-    ],
-    "review_status": "已對照原始圖片；原圖 A 選項重複印出「公開說明書的印製費用」兩次，文字版去除重複；答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 22,
-    "verified_from_user_text": true,
-    "answer_review": "答案疑義待教材確認",
-    "answer_review_note": "教材標示D（全部皆是），但投信投顧公會明確說明管理費與保管費已反映於基金淨值，故B、C不符合「不會從淨值中扣除」。題目可能誤植，暫保留教材答案D並提示疑義，不可視為正確已核實。",
-    "answer_review_source": "https://www.sitca.org.tw/ROC/Protect/PT6001.aspx?PGMID=PT"
-  },
-  {
-    "id": 139,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 23,
-    "image": "assets/q139.webp",
-    "answer": "D",
-    "text": "自2021年元旦起,對於投資區域在國內的基金而言,其單筆配息收入若超過新台幣2萬元，投資人將會被 就源扣繳多少百分比的補充保費 ?",
-    "options": [
-      "1%",
-      "2%",
-      "1.91%",
-      "2.11%"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 23,
-    "answer_review": "官方資料核實",
-    "answer_review_note": "2021-01-01起補充保險費率為2.11%；本題明定2021年，教材D符合。 來源：https://www.nhi.gov.tw/ch/cp-3283-34642-2589-1.html"
-  },
-  {
-    "id": 140,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 24,
-    "image": "assets/q140.webp",
-    "answer": "C",
-    "text": "對於投資區域在國內的基金而言，其單筆配息收入若超過新台幣多少元，投資人將會被就源扣繳補充保費？",
-    "options": [
-      "5,000元",
-      "1萬元",
-      "2萬元",
-      "3萬元"
-    ],
-    "review_status": "已對照原始圖片核對題幹及四個選項；標點及空白已正規化。答案沿用教材索引，未獨立驗證。",
-    "verified_from_image": true,
-    "original_index": 24,
-    "answer_review": "官方資料支持（附適用條件）",
-    "answer_review_note": "一般股利、利息等符合補充保費規定的單次給付扣取下限為2萬元；本題「基金配息」仍須確認所得性質，不能一概認定都要扣繳。 來源：https://media.nhi.gov.tw/md/dl-51883-012a8cc180df457a9d57d26e424703a6-3.pdf"
-  },
-  {
-    "id": 141,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 25,
-    "image": "assets/q141.webp",
-    "answer": "B",
-    "text": "若基金經理人同時管理或協管其他基金者，基金經理人應具備多少年以上管理同類型基金或協助管理同類資產之經驗？",
-    "options": [
-      "1年",
-      "2年",
-      "3年",
-      "5年"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 25,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 142,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 26,
-    "image": "assets/q142.webp",
-    "answer": "D",
-    "text": "私募基金的募集對象包括符合特定條件之自然人、法人或基金，依最新規定，其應募人總數不得超過多少人？",
-    "options": [
-      "35人",
-      "50人",
-      "80人",
-      "99人"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 26,
-    "verified_from_user_text": true,
-    "answer_review": "官方法規核實（有適用範圍／例外）",
-    "answer_review_note": "《證券投資信託及顧問法》第11條及《證券投資信託基金管理辦法》第51條：符合特定條件的自然人、法人或基金，應募人總數不得超過99人。注意：歷史法規曾為35人，題目明確寫「最新規定」。",
-    "answer_review_source": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400121"
-  },
-  {
-    "id": 143,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 27,
-    "image": "assets/q143.webp",
-    "answer": "C",
-    "text": "有關開放型基金的申購流程，何者有誤？",
-    "options": [
-      "投資人可向投信公司或代銷機構申購基金",
-      "申購價款多以申購當天的淨值計算",
-      "投資台灣的境內股票型基金，申購價款及手續費需於申購申請日之次2個營業日支付",
-      "有臨櫃、傳真、郵寄、網路、語音等下單方式"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 27,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 144,
-    "chapter": "第四章",
-    "source": "PDF 4(7)",
-    "sourceIndex": 28,
-    "image": "assets/q144.webp",
-    "answer": "A",
-    "text": "每一基金投資於任一上市(櫃)公司承銷股票之總數,不得超過該次承銷總數之 :",
-    "options": [
-      "3%",
-      "5%",
-      "10%",
-      "15%"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 28,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 145,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 1,
-    "image": "assets/q145.webp",
-    "answer": "B",
-    "text": "有關境外基金與境內基金的比較，何者有誤 ?",
-    "options": [
-      "境外基金在台灣境外註冊，境內基金在台灣境內註冊",
-      "以外幣計價的基金稱境外基金，以新台幣計價的基金稱境內基金",
-      "境外基金的商品種類較境內基金多元",
-      "境外基金的資訊風險較境內基金高"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 1,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 146,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 2,
-    "image": "assets/q146.webp",
-    "answer": "D",
-    "text": "下列何者是投資境外基金的風險 ?",
-    "options": [
-      "匯率風險",
-      "流動性風險",
-      "資訊風險",
-      "A、B、C選項皆是"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 2,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "境外基金可能同時有匯率、流動性與資訊風險，D。"
-  },
-  {
-    "id": 147,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 3,
-    "image": "assets/q147.webp",
-    "answer": "B",
-    "text": "個人境外所得於2010年起納入最低稅負制計算，若境外所得超過新台幣多少元，須全數計入基本所得額計算？",
-    "options": [
-      "50萬元",
-      "100萬元",
-      "150萬元",
-      "200萬元"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 3,
-    "answer_review": "官方資料核實",
-    "answer_review_note": "同一申報戶全年海外所得達100萬元，原則上全數計入基本所得額；不代表一定須繳基本稅額。 來源：https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/basic-tax-question/oversea-income/DErVYaG"
-  },
-  {
-    "id": 148,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 4,
-    "image": "assets/q148.webp",
-    "answer": "D",
-    "text": "當投資人的基本所得額未超過多少元或境外所得未超過100萬元時，境外基金的投資收益將不會有稅負的存在？",
-    "options": [
-      "500萬元",
-      "570萬元",
-      "600萬元",
-      "750萬元"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 4,
-    "answer_review": "官方資料支持（附適用條件）",
-    "answer_review_note": "個人基本所得額免稅額自113年度（2024年）起為750萬元。此題未指定年度，D適用113年度起，不可套用於更早年度；且「沒有稅負」為過度簡化敘述。 來源：https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/basic-tax-question/oversea-income/awYgOG9"
-  },
-  {
-    "id": 149,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 5,
-    "image": "assets/q149.webp",
-    "answer": "D",
-    "text": "境外所得的健保補充保費費率為 :",
-    "options": [
-      "1%",
-      "2%",
-      "2.11%",
-      "無健保補充保費"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 5,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "境外所得本身非健保補充保費列舉的扣費所得，D；具體配息性質仍需辨別。"
-  },
-  {
-    "id": 150,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 6,
-    "image": "assets/q150.webp",
-    "answer": "C",
-    "text": "金管會於2013年10月30日放寬若基金投資於亞洲及大洋洲以外之金額超過基金淨資產價值多少百分比者，得將海外投資業務「全部」委外，不受委外區域限制？",
-    "options": [
-      "50%",
-      "60%",
-      "70%",
-      "80%"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 6,
-    "answer_review": "官方歷史法規核實",
-    "answer_review_note": "金管會102年10月30日令：基金投資亞洲及大洋洲以外金額超過淨資產70%，得將海外投資業務全部複委任；答案C。原函令已廢止，僅用於核對題目所指歷史規定。",
-    "answer_review_source": "https://law.fsc.gov.tw/LawContent.aspx?id=GL000926"
-  },
-  {
-    "id": 151,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 7,
-    "image": "assets/q151.webp",
-    "answer": "D",
-    "text": "下列何者不是投資境外基金的優點 ?",
-    "options": [
-      "便於跨國投資",
-      "掌握匯率賺取匯差",
-      "取得專業投資機構的協助",
-      "獲利比境內基金高"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 7,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 152,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 8,
-    "image": "assets/q152.webp",
-    "answer": "C",
-    "text": "下列何者不能擔任境外基金的總代理人?",
-    "options": [
-      "投信公司",
-      "投顧公司",
-      "銀行",
-      "證券商"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 8,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 153,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 9,
-    "image": "assets/q153.webp",
-    "answer": "C",
-    "text": "私募境外基金時須以外幣收付相關之交割款項及費用，且境外基金管理機構於私募境外基金價款繳納完成日起幾日內，應向金管會指定之機構申報，並副知中央銀行？",
-    "options": [
-      "3日",
-      "4日",
-      "5日",
-      "10日"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 9,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 154,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 10,
-    "image": "assets/q154.webp",
-    "answer": "D",
-    "text": "台灣投資人投資金額占個別私募境外基金淨值之比率不得超過 :",
-    "options": [
-      "60%",
-      "70%",
-      "80%",
-      "90%"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 10,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 155,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 11,
-    "image": "assets/q155.webp",
-    "answer": "B",
-    "text": "依最新規定，境外基金投資大陸地區之有價證券以掛牌上市有價證券及銀行間債券市場為限，且投資總金額不得超過該境外基金淨資產價值之：",
-    "options": [
-      "10%",
-      "20%",
-      "30%",
-      "40%"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 11,
-    "answer_review": "官方法規核實（有適用範圍／例外）",
-    "answer_review_note": "證交所投資人知識網Q&A第38題說明：一般在臺募集銷售的境外基金投資大陸地區證券，以20%為原則；境外ETF及符合深耕計畫者有例外或放寬。",
-    "answer_review_source": "https://investoredu.twse.com.tw/pages/TWSE_InvestmentQA.aspx?ID=11&Page=2"
-  },
-  {
-    "id": 156,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 12,
-    "image": "assets/q156.webp",
-    "answer": "A",
-    "text": "國內投資人投資金額占個別境外基金淨值之比率不得超過 :",
-    "options": [
-      "50%",
-      "60%",
-      "70%",
-      "80%"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 12,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 157,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 13,
-    "image": "assets/q157.webp",
-    "answer": "C",
-    "text": "基金註冊地經台灣承認並公告者，或境外基金機構經金管會專案認可對提升我國資產管理業務經營與發展有具體績效貢獻事項者，國內投資人投資金額佔個別境外基金淨值之比率上限為：",
-    "options": [
-      "50%",
-      "60%",
-      "70%",
-      "80%"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 13,
-    "verified_from_user_text": true,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 158,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 14,
-    "image": "assets/q158.webp",
-    "answer": "A",
-    "text": "境外基金之投資組合不得以台灣證券市場為主要的投資地區，其投資於台灣證券市場之比率不得超過其淨值之：",
-    "options": [
-      "50%",
-      "60%",
-      "70%",
-      "80%"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 14,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 159,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 15,
-    "image": "assets/q159.webp",
-    "answer": "B",
-    "text": "總代理人申請（報）境外基金之募集及銷售，除境外指數股票型基金外，該境外基金之境外基金管理機構需成立滿多少年以上？",
-    "options": [
-      "1年",
-      "2年",
-      "3年",
-      "4年"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 15,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 160,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 16,
-    "image": "assets/q160.webp",
-    "answer": "B",
-    "text": "總代理人申請（報）境外基金之募集及銷售，除境外指數股票型基金外，該境外基金之境外基金管理機構（得含其控制或從屬機構）所管理以公開募集方式集資投資於證券之基金總資產淨值應超過多少美元或等值之外幣？",
-    "options": [
-      "10億美元",
-      "20億美元",
-      "30億美元",
-      "40億美元"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 16,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 161,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 17,
-    "image": "assets/q161.webp",
-    "answer": "C",
-    "text": "下列何者不得擔任境外基金的銷售機構 ?",
-    "options": [
-      "投信公司",
-      "投顧公司",
-      "票券商",
-      "證券商"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 17,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 162,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 18,
-    "image": "assets/q162.webp",
-    "answer": "A",
-    "text": "下列有關境外基金總代理制的敘述，何者錯誤？",
-    "options": [
-      "投資人與總代理人或銷售機構的關係為信託關係",
-      "若投資人出現財務危機，境外基金這筆財產可能會被法院強制執行",
-      "境外基金可進行廣告行銷",
-      "投資人可選擇以新台幣或直接以外幣申購境外基金"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 18,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 163,
-    "chapter": "第五章",
-    "source": "PDF 5(3)",
-    "sourceIndex": 19,
-    "image": "assets/q163.webp",
-    "answer": "D",
-    "text": "若境外基金機構符合鼓勵境外基金深耕計畫, 可選擇放寬境外基金投資大陸地區有價證券總金額上限至 :",
-    "options": [
-      "10%",
-      "20%",
-      "30%",
-      "40%"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 19,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 164,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 1,
-    "image": "assets/q164.webp",
-    "answer": "B",
-    "text": "下列有關元大台灣加權股價指數基金的敘述，何者有誤？",
-    "options": [
-      "是一檔開放型的指數型基金",
-      "在集中市場掛牌交易",
-      "以抽樣近似法模擬大盤指數的績效表現",
-      "管理費與周轉率低於一般股票型基金的水準"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 1,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 165,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 2,
-    "image": "assets/q165.webp",
-    "answer": "A",
-    "text": "下列有關指數型基金與一般股票型基金的比較，何者有誤？",
-    "options": [
-      "指數型基金採主動式管理策略，一般股票型基金採被動式管理策略",
-      "指數型基金可讓投資人免除選股、選基金的煩惱",
-      "一般股票型基金的管理策略會因撤換基金經理人而有不同",
-      "指數型基金的管理費低於一般股票型基金的水準"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 2,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 166,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 3,
-    "image": "assets/q166.webp",
-    "answer": "A",
-    "text": "下列有關保本型基金的敘述,何者有誤 ?",
-    "options": [
-      "由於至少可領回本金的全部,保證投資人不會有損失",
-      "保本率愈高 ,參與率愈低",
-      "保本率愈低，可投資於衍生性金融商品的比重愈高",
-      "提前贖回可能要支付懲罰性的贖回手續費"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 3,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 167,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 4,
-    "image": "assets/q167.webp",
-    "answer": "C",
-    "text": "保本型基金的保本率愈高：",
-    "options": [
-      "參與率愈高",
-      "對投資人愈沒有保障",
-      "可投資於衍生性金融商品的比重愈低",
-      "到期期間愈短"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 4,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 168,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 5,
-    "image": "assets/q168.webp",
-    "answer": "C",
-    "text": "在台灣,每一組合型基金至少應投資幾個以上的子基金 ?",
-    "options": [
-      "3個",
-      "4個",
-      "5個",
-      "6個"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 5,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 169,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 6,
-    "image": "assets/q169.webp",
-    "answer": "C",
-    "text": "台灣境內組合型基金,每個子基金的最高投資上限不得超過該組合型基金淨值的 :",
-    "options": [
-      "10%",
-      "20%",
-      "30%",
-      "40%"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 6,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 170,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 7,
-    "image": "assets/q170.webp",
-    "answer": "D",
-    "text": "下列有關台灣境內組合型基金的敘述,何者正確 ?",
-    "options": [
-      "每一組合型基金至少應投資3個以上的子基金",
-      "投資的子基金得投資於其他組合基金",
-      "每個子基金的最高投資上限不得超過該組合型基金淨值的20%",
-      "以現金、銀行存款及短期票券方式持有之資產的比重得為零"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 7,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 171,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 8,
-    "image": "assets/q171.webp",
-    "answer": "B",
-    "text": "下列有關傘型基金的敘述,何者錯誤 ?",
-    "options": [
-      "若其中有1檔子基金未能發行成功，該傘型基金無法成立",
-      "傘型基金本身有淨值可供參考",
-      "子基金間不得有自動轉換機制",
-      "對投信公司而言，可豐富公司旗下的基金產品線"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 8,
-    "verified_from_user_text": true,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 172,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 9,
-    "image": "assets/q172.webp",
-    "answer": "A",
-    "text": "台灣於2004年6月30日開放本土投信公司可發行具資產配置理念的傘型基金，子基金數不得超過幾檔 ?",
-    "options": [
-      "3檔",
-      "4檔",
-      "5檔",
-      "6檔"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 9,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 173,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 10,
-    "image": "assets/q173.webp",
-    "answer": "C",
-    "text": "下列何者有利黃金基金的績效表現？",
-    "options": [
-      "某國央行拋售黃金庫存",
-      "美元升值",
-      "市場爆發金融危機",
-      "黃金市場供過於求"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 10,
-    "verified_from_user_text": true,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 174,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 11,
-    "image": "assets/q174.webp",
-    "answer": "D",
-    "text": "下列何者會影響能源基金的表現 ?",
-    "options": [
-      "美元升貶",
-      "OPEC減產協議",
-      "景氣循環",
-      "A、B、C選項皆是"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 11,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "匯率、OPEC產量決策與景氣循環均會影響能源市場，D。"
-  },
-  {
-    "id": 175,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 12,
-    "image": "assets/q175.webp",
-    "answer": "A",
-    "text": "由信託業發行表彰其持有不動產資產價值的受益證券，向不特定人募集或向特定人私募資金運用投資於不動產及與不動產相關之權利或有價證券，稱：",
-    "options": [
-      "REITs",
-      "REATs",
-      "存託憑證",
-      "不動產擔保債務憑證"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 12,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 176,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 13,
-    "image": "assets/q176.webp",
-    "answer": "B",
-    "text": "下列有關期貨基金的敘述，何者有誤？",
-    "options": [
-      "又稱CTA基金",
-      "由於期貨的風險較股票高，期貨基金的風險必高於一般股票型基金",
-      "通常以多空部位來抵禦市場風險",
-      "通常以追求絕對報酬為目標"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 13,
-    "verified_from_user_text": true,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 177,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 14,
-    "image": "assets/q177.webp",
-    "answer": "B",
-    "text": "有關期貨之敘述，何者錯誤 :",
-    "options": [
-      "期貨是一種標準化的契約",
-      "只有期貨賣方須繳交保證金",
-      "運用槓桿的程度非常高",
-      "具有每日結算制度"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 14,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 178,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 15,
-    "image": "assets/q178.webp",
-    "answer": "C",
-    "text": "期貨信託基金可能會比一般傳統共同基金多出何種費用？",
-    "options": [
-      "贖回手續費",
-      "顧問費",
-      "績效費",
-      "銷售費"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 15,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 179,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 16,
-    "image": "assets/q179.webp",
-    "answer": "C",
-    "text": "某保本型基金的到期期間1年，保本率95%，連結的衍生性金融商品為股價指數買權，參與率為50%。假設投資人的投資本金為10萬元，到期時若股價指數買權的報酬率為30%，其到期報償金額為：",
-    "options": [
-      "95,000元",
-      "100,000元",
-      "110,000元",
-      "115,000元"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 16,
-    "verified_from_user_text": true,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "100000×95%＋100000×30%×50%=110000，C。"
-  },
-  {
-    "id": 180,
-    "chapter": "第六章",
-    "source": "PDF 6(3)",
-    "sourceIndex": 17,
-    "image": "assets/q180.webp",
-    "answer": "D",
-    "text": "下列何者非ESG所涵蓋的課題 ?",
-    "options": [
-      "環境保護",
-      "公司治理",
-      "企業社會責任",
-      "政府施政作為"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；不代表答案獨立驗證",
-    "verified_from_image": true,
-    "original_index": 17,
-    "verified_from_user_text": true,
-    "audit_note": "原圖與文字版題幹、選項核對一致；答案保留原教材索引，尚未獨立查證。",
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 181,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 1,
-    "image": "assets/q181.webp",
-    "answer": "C",
-    "text": "下列有關被動式ETF的敘述何者有誤？",
-    "options": [
-      "ETF在證券交易所掛牌交易",
-      "ETF屬被動式管理的基金商品",
-      "發行後受益權單位數量即固定不變",
-      "適合小額投資人投資"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 1,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 182,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 2,
-    "image": "assets/q182.webp",
-    "answer": "B",
-    "text": "ETF的哪一項特性與開放型基金類似？",
-    "options": [
-      "在證券交易所掛牌交易",
-      "具有創造與贖回的機制",
-      "發行後受益權單位數量即固定不變",
-      "交易價格以市場價格為準"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 2,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 183,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 3,
-    "image": "assets/q183.webp",
-    "answer": "D",
-    "text": "ETF的哪一項特性與封閉型基金類似？",
-    "options": [
-      "ETF價格大多處於折價狀態",
-      "具有創造與贖回的機制",
-      "發行後受益權單位數量即固定不變",
-      "交易價格以市場價格為準"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 3,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 184,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 4,
-    "image": "assets/q184.webp",
-    "answer": "C",
-    "text": "凡是國內投信公司所發行的ETF，其交易單位一律為：",
-    "options": [
-      "100單位",
-      "500單位",
-      "1000單位",
-      "10000單位"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 4,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 185,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 5,
-    "image": "assets/q185.webp",
-    "answer": "D",
-    "text": "在台灣，追蹤國外指數的ETF，漲跌幅限制為：",
-    "options": [
-      "5%",
-      "10%",
-      "20%",
-      "無限制"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 5,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 186,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 6,
-    "image": "assets/q186.webp",
-    "answer": "B",
-    "text": "元大台灣50的漲跌幅限制為：",
-    "options": [
-      "5%",
-      "10%",
-      "20%",
-      "無限制"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 6,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 187,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 7,
-    "image": "assets/q187.webp",
-    "answer": "B",
-    "text": "在台灣，除債券ETF外，一般ETF的證券交易稅為：",
-    "options": [
-      "1.425‰",
-      "1‰",
-      "3‰",
-      "無證券交易稅"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 7,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 188,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 8,
-    "image": "assets/q188.webp",
-    "answer": "D",
-    "text": "在台灣，債券ETF的證券交易稅為：",
-    "options": [
-      "1.425‰",
-      "1‰",
-      "3‰",
-      "無證券交易稅"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 8,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 189,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 9,
-    "image": "assets/q189.webp",
-    "answer": "B",
-    "text": "下列有關被動式ETF與指數型基金的比較，何者有誤？",
-    "options": [
-      "指數型基金屬於開放型基金，投資人必須直接向投信公司或其代銷機構申購或贖回",
-      "兩者交易價格均以「基金淨值」為準",
-      "被動式ETF的管理費低於指數型基金",
-      "被動式ETF的績效表現通常較貼近標的指數"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 9,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 190,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 10,
-    "image": "assets/q190.webp",
-    "answer": "C",
-    "text": "下列有關國外成分股ETF和境外ETF的比較，何者有誤？",
-    "options": [
-      "兩者交易幣別均為新台幣",
-      "兩者均沒有漲跌幅限制",
-      "兩者的交易單位均為100單位",
-      "兩者均在台灣證券交易所掛牌交易"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 10,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 191,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 11,
-    "image": "assets/q191.webp",
-    "answer": "D",
-    "text": "當台灣50指數單周上漲2%時，元大台灣50正2單日正向2倍基金的單周漲幅應為：",
-    "options": [
-      "2%",
-      "3%",
-      "4%",
+    "text": "在半強式效率市場中,若公司宣告 EPS 的水準不如市場預期時,其股價會:",
+    "options": [
+      "上漲",
+      "下跌",
+      "沒有反應",
       "無法得知"
     ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 11,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "answer": "B",
+    "section": "9.2 市場效率性對基金管理策略的影響",
+    "page": 2,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 192,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
+    "id": 906,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第3頁",
+    "sourceIndex": 6,
+    "text": "當市場利率或殖利率大於債券之票面利率時,該債券應屬:",
+    "options": [
+      "折價",
+      "溢價",
+      "平價",
+      "無法判斷"
+    ],
+    "answer": "A",
+    "section": "9.3 主動式管理策略",
+    "page": 3,
+    "note": "殖利率高於票面利率 → 折價；低於 → 溢價。",
+    "image": ""
+  },
+  {
+    "id": 907,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第3頁",
+    "sourceIndex": 7,
+    "text": "殖利率曲線(Yield Curve)和下列哪一敘述較有關係?",
+    "options": [
+      "在同一時間,相同條件下之不同到期日債券殖利率之比較圖",
+      "同一債券歷年來的殖利率走勢圖",
+      "不同銀行間的定存利率之比較圖",
+      "不同國家間的AAA債券殖利率比較"
+    ],
+    "answer": "A",
+    "section": "9.3 主動式管理策略",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 908,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第3頁",
+    "sourceIndex": 8,
+    "text": "有關由上而下投資策略的敘述,何者正確? A.先由國內外總體經濟面著眼,再尋求各產業景氣狀況,最後依照公司因素進行選股;B.不論總體環境及產業景氣好壞,若公司體質優良即進行投資;C.最強調個別公司因素",
+    "options": [
+      "僅A.",
+      "僅B.",
+      "僅C.",
+      "A與C."
+    ],
+    "answer": "A",
+    "section": "9.3 主動式管理策略",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 909,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第4頁",
+    "sourceIndex": 9,
+    "text": "甲債券6個月的折現因子(Discount Factor)為0.97,在6個月後該債券之價格為15,000元,目前該債券之價格為多少?",
+    "options": [
+      "14,700元",
+      "14,550元",
+      "15,000元",
+      "16,000元"
+    ],
+    "answer": "B",
+    "section": "9.3 主動式管理策略",
+    "page": 4,
+    "note": "現值 = 未來價格 × 折現因子 = 15,000×0.97 = 14,550 元。",
+    "image": ""
+  },
+  {
+    "id": 910,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第4頁",
+    "sourceIndex": 10,
+    "text": "有關動能投資策略(Momentum Investment Strategy)與反向投資策略(Contrarian Investment Strategy)之敘述,何者「正確」?甲.買賣策略相同;乙.均假設市場不具效率;丙.均強調基本分析",
+    "options": [
+      "僅甲",
+      "僅乙",
+      "僅甲與丙",
+      "僅乙與丙"
+    ],
+    "answer": "B",
+    "section": "9.3 主動式管理策略",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 911,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第4頁",
+    "sourceIndex": 11,
+    "text": "投資管理中,所謂被動式管理(Passive Management)是指投資組合通常將資金投資於:",
+    "options": [
+      "銀行定存",
+      "國庫券",
+      "市場投資組合",
+      "β值大於1之證券"
+    ],
+    "answer": "C",
+    "section": "9.4 被動式管理策略",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 912,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第5頁",
     "sourceIndex": 12,
-    "image": "assets/q192.webp",
-    "answer": "D",
-    "text": "元大台灣50正2單日正向2倍基金的每日最大漲跌幅限制為：",
+    "text": "有關台灣 50 指數的敘述,何者為非?",
     "options": [
-      "7%",
-      "10%",
-      "14%",
-      "20%"
+      "包含 50 檔成分股",
+      "佔台股總市值約 50%",
+      "與台灣加權指數具有高度相關性",
+      "可做為指數期貨、指數選擇權的標的指數"
     ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 12,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "answer": "B",
+    "section": "9.4 被動式管理策略",
+    "page": 5,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 193,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
+    "id": 913,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第5頁",
     "sourceIndex": 13,
-    "image": "assets/q193.webp",
-    "answer": "A",
-    "text": "下列何者具有交易槓桿型及反向型ETF的資格：",
+    "text": "當市場符合效率市場的情況時,投資人應採取何種投資策略較為適合?",
     "options": [
-      "已開立信用交易帳戶",
-      "最近1年內委託買賣台灣期貨交易所上市之期貨交易契約成交達5筆(含)以上",
-      "最近1年內委託買賣認購(售)權證成交達5筆(含)以上",
-      "A、B、C選項皆是"
+      "消極性策略",
+      "積極性策略",
+      "主動式管理",
+      "短線交易"
     ],
-    "review_status": "題幹與選項已對照原圖；教材答案 A 與選項 D「A、B、C皆是」需另行確認",
-    "verified_from_image": true,
-    "original_index": 13,
-    "audit_note": "保留使用者提供教材答案 A；未獨立確認答案正確性。",
-    "answer_review": "官方法規核實",
-    "answer_review_note": "依證交所受益憑證買賣辦法第4條：信用交易帳戶符合；權證或期貨交易須最近一年至少10筆，因此題目B、C之5筆不符合，正確答案A。來源：https://twse-regulation.twse.com.tw/TW/law/DOC01_print.aspx?FLCODE=FL007114&FLNO=4"
+    "answer": "A",
+    "section": "9.4 被動式管理策略",
+    "page": 5,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 194,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
+    "id": 914,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第5頁",
     "sourceIndex": 14,
-    "image": "assets/q194.webp",
-    "answer": "D",
-    "text": "下列何者無法規避股市下跌的風險？",
+    "text": "投資組合保險為何不適合如人壽保險一樣透過保險公司提供保險契約?",
     "options": [
-      "買進元大台灣50反1",
-      "融券放空股票",
-      "買進債券ETF",
-      "買進元大台灣50正2"
+      "因保險公司缺乏投資人才",
+      "因投資組合之風險主要為市場風險,無法分散",
+      "因保險法令過時落後,尚未接受此種觀念",
+      "因投資組合保險並無市場需求"
     ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 14,
-    "answer_review": "概念或計算初步核實（非官方題解）",
-    "answer_review_note": "台灣50正2為正向槓桿曝險，不能用於規避股市下跌，D。"
+    "answer": "B",
+    "section": "9.5 投資組合保險策略及市場中立策略",
+    "page": 5,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 195,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
+    "id": 915,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第6頁",
     "sourceIndex": 15,
-    "image": "assets/q195.webp",
-    "answer": "C",
-    "text": "若預期美元將持續降息，應：",
+    "text": "投資組合保險的目的:",
     "options": [
-      "買進期元大美元指數",
-      "買進期元大美元指正2",
-      "買進期元大美元指反1",
-      "買進期元大S&P原油反1"
+      "設定投資組合價值之上限",
+      "希望投資組合的價值能在一定的風險程度下增加",
+      "鎖定投資組合之價值",
+      "選項(A)、(B)、(C)皆非"
     ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 15,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "answer": "B",
+    "section": "9.5 投資組合保險策略及市場中立策略",
+    "page": 6,
+    "note": "",
+    "image": ""
   },
   {
-    "id": 196,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
+    "id": 916,
+    "chapter": "第九章",
+    "source": "第9章自我評量 PDF · 第6頁",
     "sourceIndex": 16,
-    "image": "assets/q196.webp",
-    "answer": "C",
-    "text": "股票ETF的最近30個營業日平均規模低於多少元即達下市門檻？",
+    "text": "投資組合保險操作策略最為人詬病的是對股市:",
     "options": [
-      "2,000萬元",
-      "5,000萬元",
-      "1億元",
-      "2億元"
+      "造成助漲助跌",
+      "助長投機風氣",
+      "抑制股價上漲",
+      "助長內線交易"
     ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 16,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 197,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 17,
-    "image": "assets/q197.webp",
-    "answer": "D",
-    "text": "債券ETF的最近30個營業日平均規模低於多少元即達下市門檻？",
-    "options": [
-      "2,000萬元",
-      "5,000萬元",
-      "1億元",
-      "2億元"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 17,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 198,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 18,
-    "image": "assets/q198.webp",
-    "answer": "C",
-    "text": "期貨ETF最近30個營業日之平均單位淨值較其最初單位淨值累積跌幅達多少百分比時或基金平均規模低於新台幣多少元，即達下市門檻？",
-    "options": [
-      "70%; 2,000萬元",
-      "90%; 5,000萬元",
-      "90%; 2,000萬元",
-      "70%; 5,000萬元"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 18,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 199,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 19,
-    "image": "assets/q199.webp",
-    "answer": "D",
-    "text": "下列有關ETN的敘述，何者錯誤？",
-    "options": [
-      "發行之後即在集中市場掛牌交易",
-      "不能從事信用交易",
-      "發行證券商會承諾於到期時支付投資人在持有期間所追蹤之報酬指數完全相同的報酬",
-      "會持有追蹤指數之成分股"
-    ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 19,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
-  },
-  {
-    "id": 200,
-    "chapter": "第七章",
-    "source": "PDF 7(2)",
-    "sourceIndex": 20,
-    "image": "assets/q200.webp",
     "answer": "A",
-    "text": "就長期而言，即便ETF所追蹤的指數波動不大，槓反ETF或期貨ETF的淨值也會因為什麼成本過高而自然下滑，所以不適合投資人長期持有？",
+    "section": "9.5 投資組合保險策略及市場中立策略",
+    "page": 6,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1001,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第1頁",
+    "sourceIndex": 1,
+    "text": "GDP等於:",
     "options": [
-      "轉倉成本",
-      "持有成本",
-      "投資本金的利息成本",
-      "機會成本"
+      "C-I+G+X-M",
+      "C+I+G+X-M",
+      "C+I+G+X+M",
+      "C+I+G-X+M"
     ],
-    "review_status": "已於 2026-10-21 對照原圖核對題幹及 A～D 選項；答案沿用教材索引，未獨立驗證",
-    "verified_from_image": true,
-    "original_index": 20,
-    "answer_review": "未獨立複核",
-    "answer_review_note": ""
+    "answer": "B",
+    "section": "",
+    "page": 1,
+    "note": "GDP=C+I+G+(X−M)：消費、投資、政府支出、淨出口。",
+    "image": ""
+  },
+  {
+    "id": 1002,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第1頁",
+    "sourceIndex": 2,
+    "text": "景氣對策信號分數為30分,相對應的燈號為",
+    "options": [
+      "藍燈",
+      "黃藍燈",
+      "綠燈",
+      "黃紅燈"
+    ],
+    "answer": "C",
+    "section": "",
+    "page": 1,
+    "note": "原始題庫標記 C；依題庫作答，燈號門檻以指定教材為準。",
+    "image": ""
+  },
+  {
+    "id": 1003,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第2頁",
+    "sourceIndex": 3,
+    "text": "下列何者不是景氣動向指標的同時指標?",
+    "options": [
+      "製造業銷售鞏指數",
+      "實質機械及電機設備進口值",
+      "非農業部門就業人數",
+      "金融業隔夜拆款利率"
+    ],
+    "answer": "A",
+    "section": "",
+    "page": 2,
+    "note": "原 PDF 標記 A，景氣指標組成可能隨版本調整，以老師教材為準。",
+    "image": ""
+  },
+  {
+    "id": 1004,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第2頁",
+    "sourceIndex": 4,
+    "text": "下列何者為景氣動向指標的落後指標?",
+    "options": [
+      "全體金融機構放款與投資",
+      "實質海關出口值",
+      "股價指數",
+      "實質半導體設備進口值"
+    ],
+    "answer": "A",
+    "section": "",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1005,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第2頁",
+    "sourceIndex": 5,
+    "text": "預期新台幣升值,則:",
+    "options": [
+      "對台灣出口業有利",
+      "顧忌資金會流入台灣",
+      "會減少股市資金動能",
+      "對台灣進口業不利"
+    ],
+    "answer": "B",
+    "section": "",
+    "page": 2,
+    "note": "原文「顧忌資金」疑為「國際資金」；保留原文，預期升值可能吸引資金流入。",
+    "image": ""
+  },
+  {
+    "id": 1006,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第3頁",
+    "sourceIndex": 6,
+    "text": "採購經理人指數以多少數值作為製造業景氣好壞的分水嶺?",
+    "options": [
+      "30%",
+      "40%",
+      "50%",
+      "100%"
+    ],
+    "answer": "C",
+    "section": "",
+    "page": 3,
+    "note": "PMI 50 為榮枯分水嶺：高於 50 通常代表擴張，低於 50 代表收縮。",
+    "image": ""
+  },
+  {
+    "id": 1007,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第3頁",
+    "sourceIndex": 7,
+    "text": "投資何種時期的產業風險最高,但也可能會有驚人的報酬?",
+    "options": [
+      "草創時期",
+      "擴張時期",
+      "成熟時期",
+      "衰退時期"
+    ],
+    "answer": "A",
+    "section": "",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1008,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第3頁",
+    "sourceIndex": 8,
+    "text": "下列何種產業屬於防禦型產業?",
+    "options": [
+      "汽車產業",
+      "家電產業",
+      "生技醫療產業",
+      "運輸產業"
+    ],
+    "answer": "D",
+    "section": "",
+    "page": 3,
+    "note": "注意：原 PDF 標記 D（運輸產業）；一般教材常將醫療視為防禦型，這題建議向老師確認。",
+    "image": ""
+  },
+  {
+    "id": 1009,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第3頁",
+    "sourceIndex": 9,
+    "text": "下列何者是葛蘭碧八大法則的買進訊號?",
+    "options": [
+      "移動平均線從下降趨勢轉為水平或上升趨勢,而股價由下向上突破移動平均線",
+      "股價雖上升突破移動平均線,但馬上又回跌到移動平均線之下,且移動平均線繼續下跌",
+      "股價在移動平均線之下,反彈時未超越移動平均線又再下跌",
+      "股價在上升且位於移動平均線之上,忽然暴漲,離移動平均線愈來愈遠,但很可能在趨向移動平均線"
+    ],
+    "answer": "A",
+    "section": "",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1010,
+    "chapter": "第十章",
+    "source": "第10章自我評量 PDF · 第4頁",
+    "sourceIndex": 10,
+    "text": "下列何者屬於利率敏感型產業?",
+    "options": [
+      "營建業",
+      "家電產業",
+      "生技醫療產業",
+      "公共運輸產業"
+    ],
+    "answer": "A",
+    "section": "",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1101,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第1頁",
+    "sourceIndex": 1,
+    "text": "基金經理人之投資組合績效表現包含下列哪些能力?A.選股能力;B.擇時能力",
+    "options": [
+      "僅A.",
+      "僅B.",
+      "A.與B.皆是",
+      "A.與B.均不對"
+    ],
+    "answer": "C",
+    "section": "11.1 基金績效評估的準則",
+    "page": 1,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1102,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第1頁",
+    "sourceIndex": 2,
+    "text": "具有選時能力的股票型共同基金經理人,在股市下跌期間,其持有投資組合的Beta係數應:",
+    "options": [
+      "大於1",
+      "等於1",
+      "等於0",
+      "小於1"
+    ],
+    "answer": "D",
+    "section": "11.1 基金績效評估的準則",
+    "page": 1,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1103,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第2頁",
+    "sourceIndex": 3,
+    "text": "夏普指標(Sharpe Index)又可稱為:",
+    "options": [
+      "報酬對變動比率",
+      "變動報酬比率",
+      "Alpha指標",
+      "報酬變異比率"
+    ],
+    "answer": "D",
+    "section": "11.2 基金績效指標",
+    "page": 2,
+    "note": "PDF 選 D。夏普比率用總風險（標準差），不是 β。",
+    "image": ""
+  },
+  {
+    "id": 1104,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第2頁",
+    "sourceIndex": 4,
+    "text": "依據CAPM,某共同基金的詹森指標(Alpha)小於零,代表該共同基金:",
+    "options": [
+      "具擇時能力",
+      "不具擇時能力",
+      "具選股能力",
+      "不具選股能力"
+    ],
+    "answer": "D",
+    "section": "11.2 基金績效指標",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1105,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第2頁",
+    "sourceIndex": 5,
+    "text": "利用夏普指標衡量基金績效時,所考慮的風險如何衡量?",
+    "options": [
+      "報酬率標準差",
+      "Beta係數",
+      "變異係數",
+      "非系統風險"
+    ],
+    "answer": "A",
+    "section": "11.2 基金績效指標",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1106,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第3頁",
+    "sourceIndex": 6,
+    "text": "在考量風險因素之下,下列指標中,哪一項不適合用來衡量投資績效?",
+    "options": [
+      "夏普指標",
+      "崔納指標",
+      "Beta係數",
+      "詹森的Alpha指標"
+    ],
+    "answer": "C",
+    "section": "11.2 基金績效指標",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1107,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第3頁",
+    "sourceIndex": 7,
+    "text": "詹森指標(Jensen Index)又可稱為:",
+    "options": [
+      "報酬變動比率",
+      "報酬變異比率",
+      "變動報酬比率",
+      "Alpha 指標"
+    ],
+    "answer": "D",
+    "section": "11.2 基金績效指標",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1108,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第3頁",
+    "sourceIndex": 8,
+    "text": "崔納指標之計算考慮何種風險?",
+    "options": [
+      "個別風險",
+      "系統風險",
+      "總風險",
+      "報酬率標準差"
+    ],
+    "answer": "B",
+    "section": "11.2 基金績效指標",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1109,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第4頁",
+    "sourceIndex": 9,
+    "text": "在投資組合績效評估中,崔納(Treynor)指標的計算方式為:",
+    "options": [
+      "超額報酬/非系統風險",
+      "超額報酬/總風險",
+      "超額報酬/系統風險",
+      "超額報酬/無風險利率"
+    ],
+    "answer": "C",
+    "section": "11.2 基金績效指標",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1110,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第4頁",
+    "sourceIndex": 10,
+    "text": "投資組合X之平均報酬率為13.6%、貝它(Beta)係數為1.1、報酬率標準差為20%,假設市場投資組合平均報酬率為12%,無風險利率為6%,請問組合X之詹森(Jensen)指標為多少?",
+    "options": [
+      "0.015",
+      "0.069",
+      "0.38",
+      "0.01"
+    ],
+    "answer": "D",
+    "section": "11.2 基金績效指標",
+    "page": 4,
+    "note": "Jensen α = Rp−[Rf+βp(Rm−Rf)] = 13.6%−[6%+1.1×(12%−6%)] = 1%=0.01。",
+    "image": ""
+  },
+  {
+    "id": 1111,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第4頁",
+    "sourceIndex": 11,
+    "text": "依據CAPM,某共同基金的詹森指標(Alpha)小於零,代表該共同基金:",
+    "options": [
+      "具擇時能力",
+      "不具擇時能力",
+      "具選股能力",
+      "不具選股能力"
+    ],
+    "answer": "D",
+    "section": "11.2 基金績效指標",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1112,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第5頁",
+    "sourceIndex": 12,
+    "text": "下列何者指標適合尚未完全分散仍存有非系統風險投資組合績效之評估?",
+    "options": [
+      "夏普指標",
+      "崔納指標",
+      "詹森指標",
+      "Beta係數"
+    ],
+    "answer": "A",
+    "section": "11.2 基金績效指標",
+    "page": 5,
+    "note": "未充分分散時仍有非系統風險，應使用標準差衡量總風險（Sharpe）。",
+    "image": ""
+  },
+  {
+    "id": 1113,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第5頁",
+    "sourceIndex": 13,
+    "text": "評估國內高科技股票基金績效時,下列哪一種指標最適合當作比較標準?",
+    "options": [
+      "發行量加權指數",
+      "電子股指數",
+      "新加坡摩台指數",
+      "櫃檯市場指數"
+    ],
+    "answer": "B",
+    "section": "11.3 績效屬性及風格分析",
+    "page": 5,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1114,
+    "chapter": "第十一章",
+    "source": "第11章自我評量 PDF · 第5頁",
+    "sourceIndex": 14,
+    "text": "一積極之基金經理人若預期股市將上升,應選擇下列何種投資組合?",
+    "options": [
+      "Beta係數為0.8之投資組合",
+      "Beta係數為1之投資組合",
+      "Beta係數為1.4之投資組合",
+      "Beta係數為負值之投資組合"
+    ],
+    "answer": "C",
+    "section": "11.4 基金風險管理指標",
+    "page": 5,
+    "note": "預期市場上漲時，積極策略傾向較高的 β；市場下跌則傾向較低 β。",
+    "image": ""
+  },
+  {
+    "id": 1201,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第1頁",
+    "sourceIndex": 1,
+    "text": "下列有關全權委託投資業務資產管理之敘述何者錯誤?",
+    "options": [
+      "投信投顧事業接受客戶之委託投資資產,與投信投顧事業及全權委託保管機構之自有資產,應分別獨立",
+      "投信投顧事業以委任方式經營全權委託業務,應由客戶將資產全權委託保管機構保管或信託移轉予保管機構",
+      "投信投顧事業及全權委託保管機構對其自有財產所負債務,其債權人得對委託投資資產行使其權利",
+      "除信託業兼營全權委託投資業務,得自行保管信託財產外,投信投顧事業不得保管受託投資資產"
+    ],
+    "answer": "C",
+    "section": "12.1 代客操作",
+    "page": 1,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1202,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第1頁",
+    "sourceIndex": 2,
+    "text": "投信及投顧公司經營全權委託投資業務,客戶交付之委託投資資產由誰保管?",
+    "options": [
+      "證券經紀商",
+      "投信或投顧公司",
+      "客戶指定之全權委託保管機構",
+      "投信或投顧公司指定之全權委託保管機構"
+    ],
+    "answer": "C",
+    "section": "12.1 代客操作",
+    "page": 1,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1203,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第2頁",
+    "sourceIndex": 3,
+    "text": "投信或投顧公司為受任人接受客戶全權委託投資業務,共同簽訂之三方權義協定書,係為何三方?",
+    "options": [
+      "客戶、受任人、全權委託保管機構",
+      "客戶、受任人、證券經紀商",
+      "客戶、全權委託保管機構、證券經紀商",
+      "受任人、全權委託保管機構、證券經紀商"
+    ],
+    "answer": "A",
+    "section": "12.1 代客操作",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1204,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第2頁",
+    "sourceIndex": 4,
+    "text": "全權委託契約受任人與客戶簽訂全權委託投資契約前,應有幾日以上之期間,供客戶審閱全部條款內容?",
+    "options": [
+      "五日",
+      "七日",
+      "十日",
+      "三日"
+    ],
+    "answer": "B",
+    "section": "12.1 代客操作",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1205,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第2頁",
+    "sourceIndex": 5,
+    "text": "下列何者非全權委託投資業務之範圍?",
+    "options": [
+      "運用客戶委任交付之資產進行有價證券投資",
+      "提供客戶市場商品資訊與價值分析報告",
+      "可提供客戶保證收益、損失分擔之約定",
+      "全權委託投資業務人員依投資分析報告做成決策,為客戶執行投資交易行為"
+    ],
+    "answer": "C",
+    "section": "12.1 代客操作",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1206,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第3頁",
+    "sourceIndex": 6,
+    "text": "依信託資金集合管理運用管理辦法規定,信託業辦理信託資金集合管理運用帳戶,除經主管機關核准者外,下列何者非屬信託資金集合管理運用帳戶得持有之流動性資產?",
+    "options": [
+      "公債",
+      "公司債",
+      "短期票券",
+      "銀行存款"
+    ],
+    "answer": "B",
+    "section": "12.2 集合管理運用帳戶與共同信託基金",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1207,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第3頁",
+    "sourceIndex": 7,
+    "text": "有關信託業辦理信託資金集合管理運用之運用範圍,下列何者正確?",
+    "options": [
+      "得辦理放款",
+      "得從事證券信用交易",
+      "不得辦理放款且不得從事證券信用交易",
+      "得向公營行庫提供擔保,但不得從事證券信用交易"
+    ],
+    "answer": "C",
+    "section": "12.2 集合管理運用帳戶",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1208,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第3頁",
+    "sourceIndex": 8,
+    "text": "下列何者非不動產投資信託基金之運用範疇?",
+    "options": [
+      "反浮動利率債券",
+      "已有穩定收入之不動產相關權利",
+      "不動產相關有價證券",
+      "已有穩定收入之不動產"
+    ],
+    "answer": "D",
+    "section": "12.3 不動產投資信託基金",
+    "page": 3,
+    "note": "原 PDF 標記 D，但「已有穩定收入之不動產」通常屬 REIT 投資範圍；A 也值得查證。保留教材標示，請向老師確認。",
+    "image": ""
+  },
+  {
+    "id": 1209,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第4頁",
+    "sourceIndex": 9,
+    "text": "下列何者非屬不動產證券化之特性?",
+    "options": [
+      "投資金額較低",
+      "權益可分割性",
+      "經營專業化",
+      "投資單位以分棟分層分戶方式銷售"
+    ],
+    "answer": "D",
+    "section": "12.3 不動產投資信託基金",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1210,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第4頁",
+    "sourceIndex": 10,
+    "text": "有關不動產證券化之效益,下列何者錯誤?",
+    "options": [
+      "增加投資管道",
+      "擴大發行市場",
+      "加速公共建設",
+      "增加住宅市場之假性需求"
+    ],
+    "answer": "D",
+    "section": "12.3 不動產投資信託基金",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1211,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第4頁",
+    "sourceIndex": 11,
+    "text": "除經主管機關核准者外,有關不動產投資信託基金閒置資金之運用範圍,下列何者錯誤?",
+    "options": [
+      "銀行存款",
+      "政府債券",
+      "金融債券",
+      "上市公司股票"
+    ],
+    "answer": "D",
+    "section": "12.3 不動產投資信託基金",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1212,
+    "chapter": "第十二章",
+    "source": "第12章自我評量 PDF · 第5頁",
+    "sourceIndex": 12,
+    "text": "有關我國不動產證券化之制度,下列敘述何者錯誤?",
+    "options": [
+      "不動產投資信託屬於金錢信託",
+      "可向特定人私募或向不特定人公開募集",
+      "不動產資產信託係先發行證券募集資金再投資不動產",
+      "包括「不動產投資信託」與「不動產資產信託」兩種制度"
+    ],
+    "answer": "C",
+    "section": "12.3 不動產投資信託基金",
+    "page": 5,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1301,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第1頁",
+    "sourceIndex": 1,
+    "text": "避險基金(Hedge Fund)為規避風險並增加收益,通常會:甲.買賣衍生性金融商品;乙.使用槓桿;丙.運用買進和放空之投資策略",
+    "options": [
+      "僅甲、丙",
+      "僅乙、丙",
+      "僅甲、乙",
+      "甲、乙、丙"
+    ],
+    "answer": "D",
+    "section": "13.1 對沖基金的意義",
+    "page": 1,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1302,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第1頁",
+    "sourceIndex": 2,
+    "text": "下列何者具有追求絕對報酬的特性?",
+    "options": [
+      "股票型基金",
+      "平衡型基金",
+      "債券型基金",
+      "對沖基金"
+    ],
+    "answer": "D",
+    "section": "13.1 對沖基金的意義",
+    "page": 1,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1303,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第2頁",
+    "sourceIndex": 3,
+    "text": "根據美國1940年的投資公司法規,對沖基金如採有限合夥人制,一旦合夥人數超過多少人,必須定期公開財務報表,且基金的交易細節與融資槓桿程度都將受到嚴格限制?",
+    "options": [
+      "80人",
+      "90人",
+      "100人",
+      "150人"
+    ],
+    "answer": "C",
+    "section": "13.1 對沖基金的意義",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1304,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第2頁",
+    "sourceIndex": 4,
+    "text": "下列何種基金會收取績效費?",
+    "options": [
+      "股票型基金",
+      "組合型基金",
+      "保本型基金",
+      "對沖基金"
+    ],
+    "answer": "D",
+    "section": "13.1 對沖基金的意義",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1305,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第2頁",
+    "sourceIndex": 5,
+    "text": "下列何種類型的對沖基金會將資金投入具有高成長潛力的股票(多頭部位),而這些股票通常具有高本益比、低股利、規模較小的特性?",
+    "options": [
+      "權益市場中立型",
+      "機會型",
+      "積極成長型",
+      "多元化事件導向型"
+    ],
+    "answer": "C",
+    "section": "13.2 對沖基金的種類與投資策略",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1306,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第3頁",
+    "sourceIndex": 6,
+    "text": "下列何種類型的對沖基金會同時建立股票的多頭部位及空頭部位,以消除其市場風險;並以精準的選股,買進預期績效可以擊敗市場的股票,並且放空表現將不如市場的股票,以賺取其間的價差利益?",
+    "options": [
+      "權益市場中立型",
+      "危難證券型",
+      "合併套利型",
+      "總體型"
+    ],
+    "answer": "A",
+    "section": "13.2 對沖基金的種類與投資策略",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1307,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第3頁",
+    "sourceIndex": 7,
+    "text": "下列何種類型的對沖基金會利用公司面臨破產或組織重整的危機時,以極低的價格買進這些公司的股票、公司債或其他證券,希望待公司未來擺脫財務困境或重整成功後,其證券價格能有驚人的漲幅,以從中獲取利潤?",
+    "options": [
+      "危難證券型",
+      "機會型",
+      "積極成長型",
+      "多元化事件導向型"
+    ],
+    "answer": "A",
+    "section": "13.2 對沖基金的種類與投資策略",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1308,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第3頁",
+    "sourceIndex": 8,
+    "text": "下列何種類型的對沖基金通常會買進價格被嚴重低估的證券,待其價格漲回其應有的價值時,再行賣出?",
+    "options": [
+      "權益市場中立型",
+      "機會型",
+      "價值型",
+      "多元化事件導向型"
+    ],
+    "answer": "C",
+    "section": "13.2 對沖基金的種類與投資策略",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1309,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第4頁",
+    "sourceIndex": 9,
+    "text": "下列何種類型的對沖基金會以多樣化的投資策略,實現短期及長期的獲利空間?",
+    "options": [
+      "多重策略型",
+      "機會型",
+      "價值型",
+      "多元化事件導向型"
+    ],
+    "answer": "A",
+    "section": "13.2 對沖基金的種類與投資策略",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1310,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第4頁",
+    "sourceIndex": 10,
+    "text": "列何種投資策略會搭配基本面及籌碼的篩選,選出股價短線超跌、股價相對偏離與股價長期超跌者?",
+    "options": [
+      "多重策略",
+      "買進乖離策略",
+      "市場中立策略",
+      "高殖利率策略"
+    ],
+    "answer": "B",
+    "section": "13.2 對沖基金的種類與投資策略",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1311,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第4頁",
+    "sourceIndex": 11,
+    "text": "去索羅斯的量子基金屬於何種類型的對沖基金?",
+    "options": [
+      "權益市場中立型",
+      "危難證券型",
+      "合併套利型",
+      "總體型"
+    ],
+    "answer": "D",
+    "section": "13.2 對沖基金的種類與投資策略",
+    "page": 4,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1312,
+    "chapter": "第十三章",
+    "source": "第13章自我評量 PDF · 第5頁",
+    "sourceIndex": 12,
+    "text": "歐、美知名的大型對沖基金為規避什麼,反而選擇在亞洲(如香港)設立據點。",
+    "options": [
+      "監管制度",
+      "設立額",
+      "投資人",
+      "租稅制度"
+    ],
+    "answer": "A",
+    "section": "13.3 對沖基金的發展",
+    "page": 5,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1401,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第1頁",
+    "sourceIndex": 1,
+    "text": "下列何者不是創投基金的特性?",
+    "options": [
+      "高風險、高報酬",
+      "主動參與公司的發展與規劃",
+      "投資期間較短",
+      "投資標的集中新興科技產業"
+    ],
+    "answer": "C",
+    "section": "",
+    "page": 1,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1402,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第1頁",
+    "sourceIndex": 2,
+    "text": "哪一發展階段的新創公司是目前台灣創投基金介入最多的標的?",
+    "options": [
+      "種子期",
+      "創建期",
+      "擴充期",
+      "成熟期"
+    ],
+    "answer": "C",
+    "section": "",
+    "page": 1,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1403,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第2頁",
+    "sourceIndex": 3,
+    "text": "哪一發展階段的新創公司是目前台灣創投基金最不願意介入的標的?",
+    "options": [
+      "種子期",
+      "創建期",
+      "擴充期",
+      "重整期"
+    ],
+    "answer": "D",
+    "section": "",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1404,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第2頁",
+    "sourceIndex": 4,
+    "text": "哪一發展階段的新創公司風險最低?",
+    "options": [
+      "種子期",
+      "創建期",
+      "成熟期",
+      "重整期"
+    ],
+    "answer": "C",
+    "section": "",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1405,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第2頁",
+    "sourceIndex": 5,
+    "text": "目前台灣的創投公司是向何者申請公司設立許可?",
+    "options": [
+      "金管會",
+      "財政部",
+      "經濟部",
+      "國發會"
+    ],
+    "answer": "C",
+    "section": "",
+    "page": 2,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1406,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第3頁",
+    "sourceIndex": 6,
+    "text": "保險公司投資創投事業可達被投資對象實收資本額的?",
+    "options": [
+      "5%",
+      "10%",
+      "25%",
+      "沒有限制"
+    ],
+    "answer": "D",
+    "section": "",
+    "page": 3,
+    "note": "原 PDF 標記 D；此處是課堂題庫答案，不代表現行保險投資法規。",
+    "image": ""
+  },
+  {
+    "id": 1407,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第3頁",
+    "sourceIndex": 7,
+    "text": "目前台灣創投公司的主管機關為何?",
+    "options": [
+      "金管會",
+      "財政部",
+      "經濟部",
+      "科技部"
+    ],
+    "answer": "D",
+    "section": "",
+    "page": 3,
+    "note": "原 PDF 標記 D；與第5題的設立機關不同，主管機關題目建議詢問老師及核對教材版本。",
+    "image": ""
+  },
+  {
+    "id": 1408,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第3頁",
+    "sourceIndex": 8,
+    "text": "下列何者不是創投基金退出的方式?",
+    "options": [
+      "輔導新創公司上市",
+      "安排與其他公司進行併購",
+      "將持股認賠殺出",
+      "將公司私有化"
+    ],
+    "answer": "C",
+    "section": "",
+    "page": 3,
+    "note": "原 PDF 標記 C；退出方式分類以教材為準。",
+    "image": ""
+  },
+  {
+    "id": 1409,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第3頁",
+    "sourceIndex": 9,
+    "text": "國發基金對同一創業投資集團之投資總金額以不超過「行政院國家發展基金加強投資創業投資事業計畫」新台幣300億元之多少比率為原則?",
+    "options": [
+      "10%",
+      "20%",
+      "30%",
+      "50%"
+    ],
+    "answer": "A",
+    "section": "",
+    "page": 3,
+    "note": "",
+    "image": ""
+  },
+  {
+    "id": 1410,
+    "chapter": "第十四章",
+    "source": "第14章自我評量 PDF · 第4頁",
+    "sourceIndex": 10,
+    "text": "目前台灣創投事業可以「公司」或「有限合夥」的組織型態設立,公司實收資 本額或有限合夥實收出資額須在新台幣多少元以上,且應具備多少人以上經營團隊,並有經營創投事業或投資產業之專業知識,能對具潛力之投資標的事業進行評估及投資決策?",
+    "options": [
+      "I億元;2人",
+      "I億元;3人",
+      "2億元;2人",
+      "2億元;3人"
+    ],
+    "answer": "D",
+    "section": "",
+    "page": 4,
+    "note": "原選項 I 億元疑為 1 億元，照 PDF 文字保留；原答案 D。",
+    "image": ""
   }
 ]
